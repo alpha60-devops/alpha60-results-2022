@@ -6,7 +6,7 @@
     "wikidata_id": "Q92590789",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Sandman_(TV_series)"
   },
-  "coverage_sha256": "98ccc23acfd9d193f6ee9a6bc5c116fb4444ef4ae331dae37987afc130cf5281",
+  "coverage_sha256": "4d0ba3311540993c5a2bb11e8a957ae89275cb0cdcff8d5a31d69eb12bee5810",
   "generated_at": "2026-09-03T03:36:06.231093+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/sandman-01-data-lt-1080p.webp": "1cbcb777df77aba80a39d5b13cf3a0e22a7a3d542cc962d8d762a4abc943689a",
     "docs/itemized/figures/sandman-01-downloads-by-day-day.svg": "4239da3b469e5b0d22c3f6146a343f0d630433d151cc62baf6b3e1bc2f0d9877",
     "docs/itemized/figures/sandman-01-downloads-by-week-sandman-01-week.svg": "f57abd3b382e9e65b803fe0f973a7feb40d513355e2b126bbb340a0801482f56",
-    "docs/itemized/sandman-01-sample-cache-audit.md": "483b121d00ea2ea6d92d2e721556b4f6221ad2c7a89458492e6034780c67d438",
+    "docs/itemized/sandman-01-sample-cache-audit.md": "8de76ef5a9d0322226fbc56d25c44d165cfbc83b76d3f4d2c523e258b26728cb",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

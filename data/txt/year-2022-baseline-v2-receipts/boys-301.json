@@ -6,7 +6,7 @@
     "wikidata_id": "Q48796994",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(TV_series)"
   },
-  "coverage_sha256": "ace33c32aa0cb00c0dee6ed9b224c47fedc67df05155dbe0b79ca1046a0963b8",
+  "coverage_sha256": "659aabf12eae46c9c5f84f315f5c239885cba1b981218211693fd73762fb6a46",
   "generated_at": "2026-09-03T00:50:51.105990+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "boys-301",
   "published_files": {
     "data/csv/bytes/boys-301-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "b5500c8220312138828cc96a13ab3e6c58622293f781c709bb0f119616ddd2e7",
-    "docs/itemized/boys-301-sample-cache-audit.md": "4cea735dce4e86b1ad43b67322db352c33e5e5105c8c5043f515f0d030d4bc02",
+    "docs/itemized/boys-301-sample-cache-audit.md": "0e32a0919986133aff76153b863312595df3e8a4be4937dfecc205975cf66836",
     "docs/itemized/figures/boys-301-carto-4k.webp": "11f4ef4e8a6302b79a227815daab4713c9955506a4f2d5db7212ff12068b363b",
     "docs/itemized/figures/boys-301-carto.png": "cca224e465c8f9a9af736d05cf66fde0ebfdeb0311bd48aad9c568e3525edc18",
     "docs/itemized/figures/boys-301-cumulative-detail-btiha-itemized-by-bytes.svg": "a6865ed97dc2ae992d6ed0445033db2846f27260223de7c92da2e27174590358",

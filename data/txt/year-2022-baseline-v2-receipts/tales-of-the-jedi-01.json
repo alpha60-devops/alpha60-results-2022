@@ -6,7 +6,7 @@
     "wikidata_id": "Q133810189",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars_Tales_(TV_anthology)"
   },
-  "coverage_sha256": "1ad0f48cbf19c6cacb12cf768fc320268e95b1615fc3f1714d87b5919bfccd4d",
+  "coverage_sha256": "085b29a7e7e61eb832ce921d10bc563967c694d8b930a8965f386ce617da6a32",
   "generated_at": "2026-09-10T00:18:02.063292+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/tales-of-the-jedi-01-data-lt-1080p.webp": "a9cfd31a59e3b5440e33b7b6cc55141ab4461673aff68882a626f313e4db842e",
     "docs/itemized/figures/tales-of-the-jedi-01-downloads-by-day-day.svg": "93c07061363967eedb9e3bc8ca220146dbd63c9649aeb624fde9d78493a23d2f",
     "docs/itemized/figures/tales-of-the-jedi-01-downloads-by-week-tales-of-the-jedi-01-week.svg": "839a877a17f76229a5fd9bcd7b16b6831ce1d80a2be802f9f8da1d7182ec49ca",
-    "docs/itemized/tales-of-the-jedi-01-sample-cache-audit.md": "e7f124a935c66b4243eb9165a393aab581f3e9b746a1eeae5f70cb5099227cf4",
+    "docs/itemized/tales-of-the-jedi-01-sample-cache-audit.md": "2a4768f1f27a037be7e20865fdd7a160e0437adbbc113b20ac1e8579bac72798",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

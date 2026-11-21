@@ -6,7 +6,7 @@
     "wikidata_id": "Q107132551",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Roar_(2022_TV_series)"
   },
-  "coverage_sha256": "c37561c97b619c58e244c5b3195ee9e4358d13c7126739666d7dda9eac949927",
+  "coverage_sha256": "b28595fdc0a81e6536f39893a97b637bfdf3a465bfbcf1a264b1ca7d4d96e5c4",
   "generated_at": "2026-09-03T02:44:52.854252+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/roar-01-data-lt-1080p.webp": "f278dde2387bc6462caacd2446750f974f1ec68dd31fe603a79b32f4613b89a8",
     "docs/itemized/figures/roar-01-downloads-by-day-day.svg": "c51630731e6c4d867529ab9c2c1e5b7b14acb676f093561f3f6c20a72f73922c",
     "docs/itemized/figures/roar-01-downloads-by-week-roar-01-week.svg": "3c08c1e4c52c0c92f5ca7e04d759ee3856875d324f46a8083d6d3f74f9ca9652",
-    "docs/itemized/roar-01-sample-cache-audit.md": "b609a3eb379cb362689c2e64662420f50a35c319ce5678e357622a42ddfca80c",
+    "docs/itemized/roar-01-sample-cache-audit.md": "5832fe12b5ce667ebfbc78b376ff3f0491ba30d9df5104586d88d35cc58c2198",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

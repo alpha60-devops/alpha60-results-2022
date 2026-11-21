@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-09T22:54:26Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/andor-112.xz/2022`
 - Hour directories: 2199
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 4 (304 missing hours)
 - Missing days: 10

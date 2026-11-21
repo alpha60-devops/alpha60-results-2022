@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-02T04:14:12Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/boys-presents-diabolical-01.xz`
 - Hour directories: 1815
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 2 (16 missing hours)
 - Missing days: 0

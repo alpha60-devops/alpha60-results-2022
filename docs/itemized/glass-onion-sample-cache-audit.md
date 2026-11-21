@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-02T04:14:14Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/glass-onion.xz`
 - Hour directories: 2543
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 109 (126 missing hours)
 - Missing days: 0

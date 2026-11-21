@@ -6,7 +6,7 @@
     "wikidata_id": "Q115766758",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Kindred_(TV_series)"
   },
-  "coverage_sha256": "fa668140ecc2022e466fdb0b5db4523e0501ee28f371ea8081fcc6d5558f0163",
+  "coverage_sha256": "25a6ca7fbc1a5c4d7313ee04982a91a946e622fc612457136e22dcc100a66507",
   "generated_at": "2026-09-10T00:17:31.805691+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/kindred-01-data-lt-1080p.webp": "8540ac750a2271d3f0716e6937f058c53ef735c3b4c4d72d2ff70f50c8fb6b55",
     "docs/itemized/figures/kindred-01-downloads-by-day-day.svg": "220bb2dfc25f2b632b63d83c863ad21b311b177c4d1e49fa71fde33614e61536",
     "docs/itemized/figures/kindred-01-downloads-by-week-kindred-01-week.svg": "697b4ba298c6e9ab1fa18adcc54ee9abde5cc755a44917c269076d4d80702689",
-    "docs/itemized/kindred-01-sample-cache-audit.md": "fbf788490cbd95ab4e3d2e52fbaf64346f7635669485a1057a93f608eb577fe5",
+    "docs/itemized/kindred-01-sample-cache-audit.md": "fe98cb76ee8859cc2fa81c1be2e20760c5ddbfceadf8550aaf02bab586ef1779",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

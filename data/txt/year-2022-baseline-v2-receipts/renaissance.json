@@ -6,7 +6,7 @@
     "wikidata_id": "Q1514402",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Renaissance_(2006_film)"
   },
-  "coverage_sha256": "97bb1bec5753d13c95751c86dead08b78770dca8f3052416935d078b983ae7a8",
+  "coverage_sha256": "090a04910cd41e26ba864ba18bb56f45c02abea52e7ff2d0369dc34b503254b2",
   "generated_at": "2026-09-03T08:19:06.582791+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -46,7 +46,7 @@
     "docs/itemized/figures/renaissance-data-lt-1080p.webp": "7d2a2511996fdff6cfe5ba8535f7ffd3471cd3688917d6f57914914fb9d5186f",
     "docs/itemized/figures/renaissance-downloads-by-day-day.svg": "33427450310ea2d6d272a812bd129e7efdbd6e9990bc727fa0aade7e3bce1a1c",
     "docs/itemized/figures/renaissance-downloads-by-week-renaissance-week.svg": "4f9ebc1156389d228398aa92af618c056b7ea55db6bd49acb7915a830265c52b",
-    "docs/itemized/renaissance-sample-cache-audit.md": "9a4bc905d640ad638b880ea33ae6dfcca6523db93151b46821b4a1e3ac0c96ce",
+    "docs/itemized/renaissance-sample-cache-audit.md": "ae931df25c0c803841b7c6dd9fcad7e1897bba3f0f938b6590f58ab6b1b6b48e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q55632122",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_Doll_(TV_series)"
   },
-  "coverage_sha256": "f557499faaacea26465e45903a6f3c76b154c9f71e1d8cdad4432c94843179cb",
+  "coverage_sha256": "ae0b1051b045c742090db6f11aec1d43ddf37780f3628bd782d47999f4e5f217",
   "generated_at": "2026-09-03T02:46:49.009106+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/russian-doll-02-data-lt-1080p.webp": "6ef2a1b9aa05876cc5cb7f34ba1d7f1e2938dcb69fdad9c456f4ba4a15bc1e67",
     "docs/itemized/figures/russian-doll-02-downloads-by-day-day.svg": "5fb16c888e756acf2b090013eef1dfe2d85b2e1af55171ac4668b0314873943f",
     "docs/itemized/figures/russian-doll-02-downloads-by-week-russian-doll-02-week.svg": "1ae9b297e5146e6b7824d2c0bc02bd39d94381d51745e4a65bd6db8b28a346b6",
-    "docs/itemized/russian-doll-02-sample-cache-audit.md": "2411284bd74703262cca3bac07d9a2c0c35944b38be601dad3625a3a0fe49020",
+    "docs/itemized/russian-doll-02-sample-cache-audit.md": "3be0e1438085a42c9df5e35e51a1857e99587eb37cd711b6982d7b0c01268cd7",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

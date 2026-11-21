@@ -6,7 +6,7 @@
     "wikidata_id": "Q84712797",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Glass_Onion:_A_Knives_Out_Mystery"
   },
-  "coverage_sha256": "554bed52267e30c6210ecde7f8db4f167cc35df01ae4b0f758296423ab6d69d7",
+  "coverage_sha256": "67df0bd17e4d86e9951333d07e6f648e3b36c6e17985cf31d61a69a58cc3df55",
   "generated_at": "2026-09-03T01:36:18.791158+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/glass-onion-data-lt-1080p.webp": "7d9a9142fe149847f2ddb9e411c40f45bbe03b2952fb2dcac7173e4602fa192b",
     "docs/itemized/figures/glass-onion-downloads-by-day-day.svg": "cffdf3acdba9921d6b81169f8242dae069c1d6613cb212a5b9d1adc2cbf45a2f",
     "docs/itemized/figures/glass-onion-downloads-by-week-glass-onion-week.svg": "c227aac14abf45424823d239f92eba5afa708efb6c19c0c77512d47c40cd62a9",
-    "docs/itemized/glass-onion-sample-cache-audit.md": "de1519510e19236a61daaf61ad61c673a900ea42e817144fd19949d7b44ee3d3",
+    "docs/itemized/glass-onion-sample-cache-audit.md": "a098265cc5b2d7c158241abc8838953a6528bf7e157e98c68fe6d1e530a37554",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q104411188",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Witcher:_Blood_Origin"
   },
-  "coverage_sha256": "37de084815311dd42d4bcf5a3082429eeaae36c13be901111980590fdc51b511",
+  "coverage_sha256": "01792bb28e18ec0bc97cda735852a0f60a541f99398a5e9f3487918d66644445",
   "generated_at": "2026-09-03T04:14:04.500118+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/witcher-blood-origin-01-data-lt-1080p.webp": "c97ebd96f45fc3fe54adc6cd01ec3223e5e36f4a9a9a7acfb6df5c55610d5448",
     "docs/itemized/figures/witcher-blood-origin-01-downloads-by-day-day.svg": "2e3555085caa658dd199377457e4eb9c0a70a6f2154836dec1df05d0daf21edc",
     "docs/itemized/figures/witcher-blood-origin-01-downloads-by-week-witcher-blood-origin-01-week.svg": "071e8aff514c11f5907b80115011939da1240695f3d11175018feee0c1e47e30",
-    "docs/itemized/witcher-blood-origin-01-sample-cache-audit.md": "99779d545bcf35cd11e668ee8e7af69f45b8ad8e6ede99b8a57c5d29ae005374",
+    "docs/itemized/witcher-blood-origin-01-sample-cache-audit.md": "0332d03499964c33595b3e7489c343a871245a067d5aa7380ab288a5cdd493dd",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q85809934",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Tokyo_Vice_(TV_series)"
   },
-  "coverage_sha256": "f0dd8c818a9c71f0032c7e40a5b0fb1e8b8d6a1fcbafcb22f41b72b18ce72289",
+  "coverage_sha256": "43f0ac58f8e8d69fa0ef1c1597c6cf42758493203dbb7c1d0625d41d95af7e9a",
   "generated_at": "2026-09-10T00:18:22.797007+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/tokyo-vice-01-data-lt-1080p.webp": "8c7c5160c56de2d9b66d9753d0c8554bc2fdc2eb95e6f6ced3ec243910deebf3",
     "docs/itemized/figures/tokyo-vice-01-downloads-by-day-day.svg": "5c2157168bf73568aebf601458f19019c71a1a04bd40d1b1d7f67f602572029f",
     "docs/itemized/figures/tokyo-vice-01-downloads-by-week-tokyo-vice-01-week.svg": "ec1e25447144b8b6dedf32a8d0d18d0cf2605c2817d9f4b90b213944db909b41",
-    "docs/itemized/tokyo-vice-01-sample-cache-audit.md": "a1558781476bf543113dbe8bef13e270c31f5db55a9f1b0281e4f2e20d4ae2c0",
+    "docs/itemized/tokyo-vice-01-sample-cache-audit.md": "dbc6059a500482bf67208b3c930924884736e691ef45de1cdd096a3cb6c2d8b2",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q107072019",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Abbott_Elementary"
   },
-  "coverage_sha256": "d6bacb7b2ca214b2906befd3b23b5b987951e6d4a3c99369be4d17fe3ab81982",
+  "coverage_sha256": "1d0211ec38b88619ef293f799cc2f2538bf2f49e3194dade6fc01b4e7bc859ae",
   "generated_at": "2026-09-03T00:23:25.611412+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "abbott-elementary-113",
   "published_files": {
     "data/csv/bytes/abbott-elementary-113-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "7d9fe58a1a19b91dacdfeaf04b360f10338c3ec77d39aa20223bb3e0cf698b56",
-    "docs/itemized/abbott-elementary-113-sample-cache-audit.md": "5246b1a781fa258f427c78567bd37d0ffde40144cc3f2c3dfc1313e3602794d7",
+    "docs/itemized/abbott-elementary-113-sample-cache-audit.md": "e0471845fcb30b03cf72515499c603eac3576ca0f4942822c40e3dc3b84cae71",
     "docs/itemized/figures/abbott-elementary-113-carto-4k.webp": "7f19de8468e154d5a9fd16cc15091fbb4f11341fb4941c6a69e22b07a79ea681",
     "docs/itemized/figures/abbott-elementary-113-carto.png": "b4d80385b2e39f481af099d9d4b7588ec1e4ac319987aebc5fc2b4d5d142a61c",
     "docs/itemized/figures/abbott-elementary-113-cumulative-detail-btiha-itemized-by-bytes.svg": "9cfcd3e4146ad0eb6fcf913db664498421a9832a18058c9a9154d79a0f27faf5",

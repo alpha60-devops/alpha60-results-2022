@@ -6,7 +6,7 @@
     "wikidata_id": "Q17572811",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Westworld_(TV_series)"
   },
-  "coverage_sha256": "81a18713778b9879d7a41165dae83ca2a98034001e7434ec91fcb86e70a3298c",
+  "coverage_sha256": "9ce91e8ca5bbe749d83ad2499151a3b6aba841d54cd411aaf71596014c380bb8",
   "generated_at": "2026-09-03T03:57:28.710880+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/westworld-401-data-lt-1080p.webp": "e564e0b565cfc962cd2108a95beea8be57c09f35e63d174f597078a95ad8fa09",
     "docs/itemized/figures/westworld-401-downloads-by-day-day.svg": "c633cdbe7707e300013896035841ada06c47833979774cae859bfc3072e31de2",
     "docs/itemized/figures/westworld-401-downloads-by-week-westworld-401-week.svg": "daf3b7edf215841d270e8e87345b62826c2dded8cc56463886803eaf8ca2b223",
-    "docs/itemized/westworld-401-sample-cache-audit.md": "c4be0e72cdf62a0f528496f77691aee9d25d6fee91da87d7e292a4ff70263238",
+    "docs/itemized/westworld-401-sample-cache-audit.md": "b901a4b3f53afbab32ff0dbfaa8c6aa19300537bf0718abe8a4118ec5ed6b3e7",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

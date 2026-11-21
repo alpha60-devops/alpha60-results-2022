@@ -6,7 +6,7 @@
     "wikidata_id": "Q110663442",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_Presents:_Diabolical"
   },
-  "coverage_sha256": "576b92326a320287e784d907cb719418d02fab77fe11975503ac1034d34de86b",
+  "coverage_sha256": "41792e15ad0b4e1064a632e9e8b818e3d3fa591071b82528e7204a8697278640",
   "generated_at": "2026-09-03T01:02:47.856528+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "boys-presents-diabolical-01",
   "published_files": {
     "data/csv/bytes/boys-presents-diabolical-01-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "8749bfe7c0bfb0ad651d60c001d1baac7eb255c4afb8e9c0ea4f0662bdb2ee37",
-    "docs/itemized/boys-presents-diabolical-01-sample-cache-audit.md": "260de8654dae926f5c888335a8699e55cd6595e8cc27a6f6d1e3f85eb1441fe6",
+    "docs/itemized/boys-presents-diabolical-01-sample-cache-audit.md": "1053ba20664c86ef2818c53a51eb1d4b589b8a7ac303b93a3f59c714de77f8cd",
     "docs/itemized/figures/boys-presents-diabolical-01-carto-4k.webp": "b34c9f3bf19a4759b81f8dc9d9924d92f524a01e21a6ac1636ed31c615fafd32",
     "docs/itemized/figures/boys-presents-diabolical-01-carto.png": "384d0a7abcf428c72f6815efc63ab5a3cfb7e26616357658ddb9291bdfd3d54a",
     "docs/itemized/figures/boys-presents-diabolical-01-cumulative-detail-btiha-itemized-by-bytes.svg": "c0d4d6408730ed6a50ac2823b16eb0d1fef139f6cd98b802ded85be0c33a0de8",

@@ -6,7 +6,7 @@
     "wikidata_id": "Q17572811",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Westworld_(TV_series)"
   },
-  "coverage_sha256": "82342cf2bd87a625dda6a634254f58c270c54a3f0a4cfb5cd198404456109ff7",
+  "coverage_sha256": "0cf8b8a9bc414cd8b4bfde70ed007eb2baff85163ed385a552d68240a97ac68f",
   "generated_at": "2026-09-03T04:09:44.306379+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/westworld-408-data-lt-1080p.webp": "794975d032b3cff125869c849a712351fde3941a6d26c4cd810ab25582ebb828",
     "docs/itemized/figures/westworld-408-downloads-by-day-day.svg": "a98fa590435fa15bab8e33e2b3f47a0d95877eaeaf4b477e9e2b168e9439db36",
     "docs/itemized/figures/westworld-408-downloads-by-week-westworld-408-week.svg": "052f109475c930fed10790609b88acd5c66e9743c8768a1abd149836f35864e1",
-    "docs/itemized/westworld-408-sample-cache-audit.md": "143ece6b6f5af2fb598f763d84a452b96c868672eb11b7ae463cfd41a11eec8f",
+    "docs/itemized/westworld-408-sample-cache-audit.md": "dccdec1480262ae6b2ee9e7e5a8b846c3155d04749666de3a376badbca432d72",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

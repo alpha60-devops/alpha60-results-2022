@@ -6,7 +6,7 @@
     "wikidata_id": "Q55635222",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Flight_Attendant"
   },
-  "coverage_sha256": "79faea42be418ea7926fda202cc0a900d993c982f5da553b8d3b6dae2e04bc8f",
+  "coverage_sha256": "530f06302e14677a7bfa10c47d7befad334a757aead29b286371196e67f378fd",
   "generated_at": "2026-09-03T01:32:17.886851+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/flight-attendant-201-data-lt-1080p.webp": "332737821661107d85e05fbfe0d93fa88a0a22728ad99def44e50ca83479edd9",
     "docs/itemized/figures/flight-attendant-201-downloads-by-day-day.svg": "5405da5410f55c6268d87d97f81dcd4aa8506a066cffe8f9d4fd580095b5c659",
     "docs/itemized/figures/flight-attendant-201-downloads-by-week-flight-attendant-201-week.svg": "9747ec51a27e6147c8d41ae932be1d24c12794d30740a0e41046dde182c2bc9d",
-    "docs/itemized/flight-attendant-201-sample-cache-audit.md": "fd5117d4db53ffd6e6680dba02f626f3bc473d7c2d58ddfe2071a2d36dd5d55a",
+    "docs/itemized/flight-attendant-201-sample-cache-audit.md": "2fc847ec186806f058827e39556c54de4d13ede635f9da4ec1fd7929974c41f0",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

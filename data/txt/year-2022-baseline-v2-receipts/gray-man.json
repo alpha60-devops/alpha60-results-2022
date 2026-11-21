@@ -6,7 +6,7 @@
     "wikidata_id": "Q104891260",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gray_Man_(2022_film)"
   },
-  "coverage_sha256": "843cfd53821982a1fc0f8af256f8e5dda937114ea94df130417626b2106dd98c",
+  "coverage_sha256": "c552fa0c80ac92dabdc003bb66002d3b699aa75592bd0a5e4ee428114c8c8133",
   "generated_at": "2026-09-03T01:46:57.325578+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/gray-man-data-lt-1080p.webp": "83ac12c2b8a1d82129ee18060bc9fa90d1f3c96b32f1301d94940cdda97360b6",
     "docs/itemized/figures/gray-man-downloads-by-day-day.svg": "188477bbeceb1242e845ac748486e1b12594ae5924192976ee0d79e0824dfa3b",
     "docs/itemized/figures/gray-man-downloads-by-week-gray-man-week.svg": "2c190116f7525e0e5ac12797e4e06988acffdd7ceaeeb31d0eb85c884cd33061",
-    "docs/itemized/gray-man-sample-cache-audit.md": "41723e4f418c0cf834623b7af21ed04dea168017cfeb32e513b773f4c109d6e9",
+    "docs/itemized/gray-man-sample-cache-audit.md": "1e2e57630875bc71979c22c5a3c039720d02204a340ae5802d5b302fc85e8f74",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

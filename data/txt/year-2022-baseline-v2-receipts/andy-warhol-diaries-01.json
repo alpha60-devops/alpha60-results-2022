@@ -6,7 +6,7 @@
     "wikidata_id": "Q111179823",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Andy_Warhol_Diaries_(TV_series)"
   },
-  "coverage_sha256": "6615970ec0513889f6d85bb7ebd03a6fa6b3fbcb14396066d1dd63a4c592e4f6",
+  "coverage_sha256": "fbc19375ea7e9a1fb952bb3094c93e270d126e5ba2943cea07b456878e830ef3",
   "generated_at": "2026-09-03T00:33:16.448044+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "andy-warhol-diaries-01",
   "published_files": {
     "data/csv/bytes/andy-warhol-diaries-01-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "9198c919ed8b3112749377ba3f10c1be40ca07e1733648b6d37237c7d8a959d6",
-    "docs/itemized/andy-warhol-diaries-01-sample-cache-audit.md": "2607ae77f6eaa5efafd693831367b7e38401fc1521b0bc3a48dcd6c4fcb046bb",
+    "docs/itemized/andy-warhol-diaries-01-sample-cache-audit.md": "b3807e17c7a6101d46655581ce63d6e6c110b1080bcbe351065cf68bdfa62b7c",
     "docs/itemized/figures/andy-warhol-diaries-01-carto-4k.webp": "ae08d8eb6bcdfbd166980618e775c9d43c16a7d71dda5e22dd470f5f1d7e45b1",
     "docs/itemized/figures/andy-warhol-diaries-01-carto.png": "08a80c788894d21faa33c6e43ec723d8b2487226d16f550b29e443fdc69e0ad3",
     "docs/itemized/figures/andy-warhol-diaries-01-cumulative-detail-btiha-itemized-by-bytes.svg": "34c7e647584b9d28fb24debb3badd948f1677f243e13828b99fae2c695cfebaf",

@@ -6,7 +6,7 @@
     "wikidata_id": "Q23016639",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Atlanta_(TV_series)"
   },
-  "coverage_sha256": "e01e5f67a103f5ed1b4fd7427c5c54f3d5f6f55e768dbb1ceac394b1143bf00a",
+  "coverage_sha256": "9771c484e566eb0e50a3ee1d0264e426501ea381dffe88c64c52aaec55848627",
   "generated_at": "2026-09-03T00:34:47.561729+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "atlanta-301",
   "published_files": {
     "data/csv/bytes/atlanta-301-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "3c793871a2a438b5bf3b2d70049f192bc609ea319a03c54ce37224c00c372097",
-    "docs/itemized/atlanta-301-sample-cache-audit.md": "c8030e63afb78f84e7998663a9cc4e6b3371b2448327460463240e07daa5044e",
+    "docs/itemized/atlanta-301-sample-cache-audit.md": "076be9ddf3e282cd3c4362d6a1f491b5b9012e646ce3b3a19df74811aceed353",
     "docs/itemized/figures/atlanta-301-carto-4k.webp": "ba0915115141facca2d8881a370c0897958e9593b29f8349eaa717f29c55407f",
     "docs/itemized/figures/atlanta-301-carto.png": "6f0fb87e05c0fb17254481e5670262e15ee3b0a70757787cfb087415755824a2",
     "docs/itemized/figures/atlanta-301-cumulative-detail-btiha-itemized-by-bytes.svg": "50288e85aaea9e392e8ef74e9568cc99f312172a1c2ca90fb97501c0bb01e46b",

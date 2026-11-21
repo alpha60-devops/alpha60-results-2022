@@ -6,7 +6,7 @@
     "wikidata_id": "Q47452423",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(TV_series)"
   },
-  "coverage_sha256": "eeb5276364ff9a19d568137b5b67169abc6dfa84536113af78e8b291885ccd5c",
+  "coverage_sha256": "565ad1e80b4598c7e1af725ece6c5b418a2ac622ce2bb8c3e990f967070db469",
   "generated_at": "2026-09-10T00:18:49.864800+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/yellowstone-505-data-lt-1080p.webp": "bf30cfb06be1f86756bed01ec844d2a4901df043a7765f34ccd034f617c2c1a4",
     "docs/itemized/figures/yellowstone-505-downloads-by-day-day.svg": "6ebb88c8a0ea1f6d5785f5ab0c7becd650da106d458751e683c2a4cf465c389a",
     "docs/itemized/figures/yellowstone-505-downloads-by-week-yellowstone-505-week.svg": "94b5f7ca0aba8c7bc76568b0406624ece8270f234557b80f250b40d60d73eef5",
-    "docs/itemized/yellowstone-505-sample-cache-audit.md": "40763ac19ff7de97a9a5ae2a6a0bd2a712c9d31fd4f3d8564fa6e6ef7567dc9f",
+    "docs/itemized/yellowstone-505-sample-cache-audit.md": "03034625ba3fb2c42310ed5ebf91779938149d8879a0ed28956cd0e49de08350",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

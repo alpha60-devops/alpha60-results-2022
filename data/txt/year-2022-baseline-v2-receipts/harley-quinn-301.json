@@ -6,7 +6,7 @@
     "wikidata_id": "Q57899682",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Harley_Quinn_(TV_series)"
   },
-  "coverage_sha256": "50dada4be5911c4c7ef2aa626a92c954a06927daf828a819809fcaa361069e2e",
+  "coverage_sha256": "adc7807c11606e66baa8c13625e2ab7759c18cd35a17718549dc0a71db97bcd7",
   "generated_at": "2026-09-03T01:35:57.940719+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/harley-quinn-301-data-lt-1080p.webp": "02ad555f520774c2f7773a9012a3aedc3260459ff378f5304546e3d4fd536afc",
     "docs/itemized/figures/harley-quinn-301-downloads-by-day-day.svg": "6604a80d71ac3837c83f651c4a2f510c9f61dbba0ed00c110e82cb1670253bc3",
     "docs/itemized/figures/harley-quinn-301-downloads-by-week-harley-quinn-301-week.svg": "85e62a54e64f4911fb1743f647b9b953afb6602440275416c6150a27d5d04bd1",
-    "docs/itemized/harley-quinn-301-sample-cache-audit.md": "4f34d54ff3dfec3e52e16b2a3e6300f26e586e213500413261b40de2a80dd336",
+    "docs/itemized/harley-quinn-301-sample-cache-audit.md": "257ed4d0c917c7825fe5648e3a9cefb928673eb7f64ae68c98f5a3522080e02e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

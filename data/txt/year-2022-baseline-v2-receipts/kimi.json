@@ -6,7 +6,7 @@
     "wikidata_id": "Q106363032",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Kimi_(film)"
   },
-  "coverage_sha256": "cd6412c1982006e7fe25a93908dedcd9ce8ec164b23871330b2c27b1eb986409",
+  "coverage_sha256": "145098dc772b3ce06f0574ce46edc2c8fc70f25b9a612b50681c61307518903a",
   "generated_at": "2026-09-03T02:01:54.595857+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/kimi-data-lt-1080p.webp": "af257fd3c1678b9bcd2ec6c25eb9abe53744d0502b5e14dbf0387ce9a2eafbf9",
     "docs/itemized/figures/kimi-downloads-by-day-day.svg": "5262b240b1c0677baf8bd05a2446b4fa6ce62462e37050fdaf6f1903c2a5719b",
     "docs/itemized/figures/kimi-downloads-by-week-kimi-week.svg": "3122dc313582132b47135605824c7849892ce416b9bd15c2b8f98f11015c7c18",
-    "docs/itemized/kimi-sample-cache-audit.md": "e2af9e5ec76b0e3132e85afececc9ae255bd19463925580977d046df3819e1ab",
+    "docs/itemized/kimi-sample-cache-audit.md": "3abda0c39abc8804417e73d49d714287c3110b2c5a6bc2d51687cf29f75c37c4",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

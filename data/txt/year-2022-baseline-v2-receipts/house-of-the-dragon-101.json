@@ -6,7 +6,7 @@
     "wikidata_id": "Q72930269",
     "wikipedia_url": "https://en.wikipedia.org/wiki/House_of_the_Dragon"
   },
-  "coverage_sha256": "015b12925c50a9a6e9b2c0bc735278e00cd6afc314362edccbf312220e6f10ca",
+  "coverage_sha256": "2b9c5a0e21e9d4a33ca4333bfbfb9f5bb7038965fb302ac7d6486fe39d43843c",
   "generated_at": "2026-09-02T08:55:18.384513+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/house-of-the-dragon-101-data-lt-1080p.webp": "7d23da558f79a9f206727c57e8908a3965e4f4fb750da077327cacef8db3a0a1",
     "docs/itemized/figures/house-of-the-dragon-101-downloads-by-day-day.svg": "7e7aade0dd600f080a4cd2a71a8e648cf20a62034e5e1c9fe52bd88ab6bd12b8",
     "docs/itemized/figures/house-of-the-dragon-101-downloads-by-week-house-of-the-dragon-101-week.svg": "d700720cf87c05c3ca35ffc78d92b0fc185149154530c68271ee52d980f909b9",
-    "docs/itemized/house-of-the-dragon-101-sample-cache-audit.md": "f38fd6d796104dc43b0247a1de6fcf5d9fbc5e903d06cc98ffb263c93a54e645",
+    "docs/itemized/house-of-the-dragon-101-sample-cache-audit.md": "e2f6d641323ef7a228c9da8c41e67570296db8269d4643439fb36084d0e3bb33",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q106830311",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowjackets_(TV_series)"
   },
-  "coverage_sha256": "b3f179082106dbd4b7f95ff85b100cb4af1585fa5ff19d44f84e13a76b4fc090",
+  "coverage_sha256": "d983d7ded250f1ed360ea7975848242708f9acf89d2abe0aebe4e04d23eec299",
   "generated_at": "2026-09-03T03:58:46.662306+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/yellowjackets-110-data-lt-1080p.webp": "75dcdfab41a86cadc3b8328e3d956a710c1f7491d8b8925d6e6c059301f4ffd9",
     "docs/itemized/figures/yellowjackets-110-downloads-by-day-day.svg": "45da9d742e35fee572d6b50dd094ce441524cb2f9c8d075246ce425f94a89a7a",
     "docs/itemized/figures/yellowjackets-110-downloads-by-week-yellowjackets-110-week.svg": "fe0371432e51ed3c511fc920ad6d21e5940101415f3250a33dc7fe94f5b59cd5",
-    "docs/itemized/yellowjackets-110-sample-cache-audit.md": "85ac683538d26229c3525e55bec0b4de82147895f74fa946db9917dca28b5c81",
+    "docs/itemized/yellowjackets-110-sample-cache-audit.md": "932f52e5352d41861262fbf65f94655c35186627f850b44df4e186069f4141a6",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

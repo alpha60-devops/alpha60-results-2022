@@ -6,7 +6,7 @@
     "wikidata_id": "Q23894629",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Eternals_(film)"
   },
-  "coverage_sha256": "a8598385f4dc700b7f862d061709aa09bee5769fb0d7f9facf623d4f63168ee3",
+  "coverage_sha256": "eb903a9819afedab20c03997ec0cdd075cd903814423f94264a15529a40fb546",
   "generated_at": "2026-09-03T01:29:54.406674+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "eternals",
   "published_files": {
     "data/csv/bytes/eternals-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "668454d0f128007f8edfacf8d393cd9fba52616adae1a31d1436bea7da7c13b4",
-    "docs/itemized/eternals-sample-cache-audit.md": "9ebfd661a3cf1f40d8b46a9ce2efa378a6e29cbe302c8819233bef983ac7e3e6",
+    "docs/itemized/eternals-sample-cache-audit.md": "a3f82cee749920608c28c80914e92f82079a551e4ff9eafaf1e7cfa78a3dfdc6",
     "docs/itemized/figures/eternals-carto-4k.webp": "59eb02c45ab7d04c42006618ef01edcf9536da8b6bcd0c227777026879680914",
     "docs/itemized/figures/eternals-carto.png": "befbcfc1e91c63745c1032685309558355562020e2f95661cb7dfa32ee00e7fb",
     "docs/itemized/figures/eternals-cumulative-detail-btiha-itemized-by-bytes.svg": "8eaddb1d00f016cb6c1887d9371ada3d8aa9fc0e88940b71e7cf4caf6010b5cc",

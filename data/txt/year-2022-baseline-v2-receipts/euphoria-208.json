@@ -6,7 +6,7 @@
     "wikidata_id": "Q56275505",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Euphoria_(American_TV_series)"
   },
-  "coverage_sha256": "a851d5a8b11bc8a0bdc9a323cc2eb42a5925ca3aab7eb51bc0fb21beafd395c9",
+  "coverage_sha256": "02dde4de3494301a7929082deac7c36efc15a7fea2e744b828da1430bacbb803",
   "generated_at": "2026-09-03T01:06:56.752528+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "euphoria-208",
   "published_files": {
     "data/csv/bytes/euphoria-208-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "5fcdde0904fe0f2f1a234b0aeeb1ecd63cbd59465cba8ecf14725d06b94ee96a",
-    "docs/itemized/euphoria-208-sample-cache-audit.md": "477e5244428086dc47c7324759e58fb2c426dc8d41c57317be1c5ba69308f06d",
+    "docs/itemized/euphoria-208-sample-cache-audit.md": "7d91b36afc0804c886740f72e8bf644f3bc3a1caa0d3416b754565ee3f1b2841",
     "docs/itemized/figures/euphoria-208-carto-4k.webp": "e4bb15344f923254e6ba66137ec93e400e4652c7c76cdf8fae0bca98c1051c70",
     "docs/itemized/figures/euphoria-208-carto.png": "9f5169df32cb2584cdf998c6b6a7d7987a4069c980532f7c7ca02c085b420f9d",
     "docs/itemized/figures/euphoria-208-cumulative-detail-btiha-itemized-by-bytes.svg": "4c32d3ac8476d43c8de295eac9bb35a7d7d8b2527332e68f74665f6e18ab033b",

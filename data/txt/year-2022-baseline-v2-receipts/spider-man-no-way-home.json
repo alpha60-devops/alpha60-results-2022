@@ -6,7 +6,7 @@
     "wikidata_id": "Q68934496",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
   },
-  "coverage_sha256": "5cacf005382b6298e9dd9db866fb9b9fdb8980bd511ad2974cdef66edfd4705d",
+  "coverage_sha256": "e41e4c11a839c942324101ace014807bc20b9055d9f87129b215cd10cc1d755a",
   "generated_at": "2026-09-03T03:28:28.173275+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/spider-man-no-way-home-data-lt-1080p.webp": "079db46caee0d72bacfbe1ee2614bea57377cde34356d151008f5db3c7634a99",
     "docs/itemized/figures/spider-man-no-way-home-downloads-by-day-day.svg": "f36c436e0e3ac24157dc75a676b1cd2aef135a634464743d4ae8f66619de8232",
     "docs/itemized/figures/spider-man-no-way-home-downloads-by-week-spider-man-no-way-home-week.svg": "4717ec07ac71d5615642fc5599d783d1a09bac944476f0297bbad2e040864dce",
-    "docs/itemized/spider-man-no-way-home-sample-cache-audit.md": "65e4f4742d27b7b93563d77e9b293b4fde45dc42f7d13de6e5fbdfaebb1caace",
+    "docs/itemized/spider-man-no-way-home-sample-cache-audit.md": "c2e9abca4328d9631726ccc5b72e262435d59ef2a3d7597b5fe5cc4ab9dfa75c",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

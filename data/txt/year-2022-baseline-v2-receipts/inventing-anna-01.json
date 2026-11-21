@@ -6,7 +6,7 @@
     "wikidata_id": "Q82396632",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Inventing_Anna"
   },
-  "coverage_sha256": "33bde5058d879cf385eb62fbfcd45a9e04b8c543ee630bb4b781a3931082787e",
+  "coverage_sha256": "1a911e16ec174193955e1c7ab0bb9a0203c55ba5dc17f65e03f71157db8926ba",
   "generated_at": "2026-09-03T01:55:38.084511+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/inventing-anna-01-data-lt-1080p.webp": "dc3d031e074f892fe3be358edea265e0564c8d1a4692ef08b9c6ffa1e0046832",
     "docs/itemized/figures/inventing-anna-01-downloads-by-day-day.svg": "a85544f52dcb0d62cea0f46be0ea0be64a676bb72be7630907dfde5bb31beb52",
     "docs/itemized/figures/inventing-anna-01-downloads-by-week-inventing-anna-01-week.svg": "366cd52b9124c713919670def95a6dc5214e8471b1152668ad0ba0bd12025432",
-    "docs/itemized/inventing-anna-01-sample-cache-audit.md": "52219f811bdda5ef98a05588bde81fa2835fb2edeae096495148699a57f9c319",
+    "docs/itemized/inventing-anna-01-sample-cache-audit.md": "35b165eabecf2bd486a333971b7dba25cfd0ddae2a3dd8ab85f163f58ff01844",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q106742665",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Peripheral_(TV_series)"
   },
-  "coverage_sha256": "f6412308611cbc5f9f37f0784b2429af5a743dd822b2f5b751fbff30036912de",
+  "coverage_sha256": "39b878e0b1e8f6109df0373d5bb990cbe81c276781ba812f2e33645d0d6ef06c",
   "generated_at": "2026-09-03T02:21:31.359553+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/peripheral-108-data-lt-1080p.webp": "505378e3071734b259aa6b20b648048b16216000845e41a7839a752e8cae2769",
     "docs/itemized/figures/peripheral-108-downloads-by-day-day.svg": "b1ae0f7f71c9dd88ed0ad41eb11ec25b3e78b4fa66b31a9924158d2e10a92c77",
     "docs/itemized/figures/peripheral-108-downloads-by-week-peripheral-108-week.svg": "c6b53077d959e1560cecf66e9e92e854efe66ed368fbbda91cefe733a829ec5f",
-    "docs/itemized/peripheral-108-sample-cache-audit.md": "0b182c4e535232c5bff13a2a2917cd91d0f583f32022b3af09990390f29c4392",
+    "docs/itemized/peripheral-108-sample-cache-audit.md": "d01a0a8593ad9ef57fa88463ea3eb47ce12210e7b738e30f91cc3b9f7d19d670",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q110639751",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Fistful_of_Vengeance"
   },
-  "coverage_sha256": "8259cf2d4032654d1391b7ef65803b9ced382eabd09ce59f8a2f868f027e8130",
+  "coverage_sha256": "f1877ba828671a2e43f1a50b158999ee1ca5f2fa570100574fc582ae595e05e4",
   "generated_at": "2026-09-03T01:26:22.873509+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/fistful-of-vengeance-data-lt-1080p.webp": "69583d33a4706fb259e308a45d70e04a4d671c6250ce6d837f9f6b0a6a999e13",
     "docs/itemized/figures/fistful-of-vengeance-downloads-by-day-day.svg": "e7c5afbbe9daaf8b203fd2a28944b0551fdaaa439a92c8cc21992168658e689b",
     "docs/itemized/figures/fistful-of-vengeance-downloads-by-week-fistful-of-vengeance-week.svg": "9dfc23b08245b666ce7e2b42003b422a3fa56313a65fdc3fed1f62b307644b4f",
-    "docs/itemized/fistful-of-vengeance-sample-cache-audit.md": "c5ef8c80ff4f7b8d6561e944033b672e3625e8eb1fdde2d7b797ff298a8544e0",
+    "docs/itemized/fistful-of-vengeance-sample-cache-audit.md": "d8b4d24153a01df0e43cc04b7e4db34cee254b07bb125badada3972a96da88cb",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

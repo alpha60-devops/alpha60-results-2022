@@ -6,7 +6,7 @@
     "wikidata_id": "Q108764447",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Enola_Holmes_2"
   },
-  "coverage_sha256": "c70b57f378a74f5318f8f4bae522f91190e27c89d7e236c10433fa4f672c8e44",
+  "coverage_sha256": "c4dc6613ea0bfd97ea055384e741ac90823f01b6df360f61e3babe77db2ff1e7",
   "generated_at": "2026-09-03T01:04:03.197514+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "enola-holmes-2",
   "published_files": {
     "data/csv/bytes/enola-holmes-2-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "05e375417733ea50c4d143ed86684469a31fa2269ab7b98430ce7467820dad00",
-    "docs/itemized/enola-holmes-2-sample-cache-audit.md": "d04d24e59aad22e7d8bdebbca1a25accec30bc5b6d029b9be52939c26f7caa4c",
+    "docs/itemized/enola-holmes-2-sample-cache-audit.md": "f3d635efe7e454ff753356f0f4ff52716ccb8add1590de071c828d5cd6ab4ebe",
     "docs/itemized/figures/enola-holmes-2-carto-4k.webp": "f1349a6c12786a53f05862cc78958e3e3aace396aa2e8cf39284948fd32eae3c",
     "docs/itemized/figures/enola-holmes-2-carto.png": "ff956d0e52c0a45aa90b92ad91c021bb46ea7debc85e9c61c440c3b70ab9246e",
     "docs/itemized/figures/enola-holmes-2-cumulative-detail-btiha-itemized-by-bytes.svg": "7d4f9c86083e6c5e072bd2a395081f6a59c5e4214af696a02aea274042b070d1",

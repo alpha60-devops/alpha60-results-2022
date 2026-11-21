@@ -6,7 +6,7 @@
     "wikidata_id": "Q105553568",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Wednesday_(TV_series)"
   },
-  "coverage_sha256": "94cb2ba82bb09b8848fb4c01f0e2207d1f2b9368e089aece71c074bbb3717f84",
+  "coverage_sha256": "3f4a5683cd759e8e7622052ff2396d53163c4c23bef1cfb7081d11eb40bce7c7",
   "generated_at": "2026-09-03T03:53:35.049121+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/wednesday-01-data-lt-1080p.webp": "7711aa2c722c6edd15680d1ce57a7fa5691657726ca0dc204858fa7b44ce5ae5",
     "docs/itemized/figures/wednesday-01-downloads-by-day-day.svg": "d7f11058bf9fdc3fbb164ed0a060dbd3e2944e93834dc7123684a0ccf68b3ac1",
     "docs/itemized/figures/wednesday-01-downloads-by-week-wednesday-01-week.svg": "94026fa849cb80346e1d3619cdb50c761dda1f3a8595553b14ac71af9cb33451",
-    "docs/itemized/wednesday-01-sample-cache-audit.md": "abc2fe6e2de13a1c211c915ecd2e349d3d83113660533b0d6b835495d01c3bc5",
+    "docs/itemized/wednesday-01-sample-cache-audit.md": "14d028b056b7e42e6a51352dc5dde52e78f908a92637f4b6ff6d5297f9eed33a",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

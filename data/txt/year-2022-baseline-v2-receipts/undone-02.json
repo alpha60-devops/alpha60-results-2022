@@ -6,7 +6,7 @@
     "wikidata_id": "Q55636530",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Undone_(TV_series)"
   },
-  "coverage_sha256": "aef356efe148079bf8e5294cbcb0a69f191f8bcb93667edb79e8411c7a17d1f8",
+  "coverage_sha256": "5566b1d316f7159d46be37eb9ade4f0ccce43a5eafc18a1f5f1601163106d549",
   "generated_at": "2026-09-03T04:06:26.441435+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/undone-02-data-lt-1080p.webp": "6459f6abe0a77be2ad0cd973547e8f4c1e3d7f33a8b2058d7677a91ddbfd632f",
     "docs/itemized/figures/undone-02-downloads-by-day-day.svg": "d994ff54ad7fdf161c7c3686a7837015a0372fd67a4f2bec32f7963fd015ae90",
     "docs/itemized/figures/undone-02-downloads-by-week-undone-02-week.svg": "8c2d4e00f1504e3faa800f243586d7fb9e93e152d6de2cf75ed236845999ac9b",
-    "docs/itemized/undone-02-sample-cache-audit.md": "d68da60cc57a2973562eb6c2f284ad4174d783cc800c90635247698ba3306e13",
+    "docs/itemized/undone-02-sample-cache-audit.md": "2337addfb9c84919a4fdd4cefe0aab47c32a03713f33d43453e0aeb8ebabeee8",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

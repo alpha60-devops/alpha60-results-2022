@@ -6,7 +6,7 @@
     "wikidata_id": "Q104845027",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Turning_Red"
   },
-  "coverage_sha256": "38b77fbd995fabe49e1c1124d3b76c0cecf5ffe169f42f2ad44fb7f9d3d295c2",
+  "coverage_sha256": "def4df82e51e8a201aaccc905596fd665cac90213ab334485ac925e9a08d884b",
   "generated_at": "2026-09-02T08:35:14.194732+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/turning-red-data-lt-1080p.webp": "aa12ff3b71d12f271e0d7ac4cd4f20aa617d3836feaf65e9a563477de80fa765",
     "docs/itemized/figures/turning-red-downloads-by-day-day.svg": "1763a85007719d37cf23b014585192ac5a10e2eb5ffd1638db23ab4f237b4bce",
     "docs/itemized/figures/turning-red-downloads-by-week-turning-red-week.svg": "d6e7f7c2eae253dcd557bc4ccc171dbd2cb0a83282ced12e285de7099d92048f",
-    "docs/itemized/turning-red-sample-cache-audit.md": "35bdf0f5cae236aebbbeb5aa39b238c75aa30c2f65d3131db2cb42e70ce011ce",
+    "docs/itemized/turning-red-sample-cache-audit.md": "5938628564d0dc727daee3c712cc7feeee95ce78400c6ea4a298d989a42ca4ea",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

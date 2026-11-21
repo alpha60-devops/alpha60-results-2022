@@ -6,7 +6,7 @@
     "wikidata_id": "Q632670",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Archer_(2009_TV_series)"
   },
-  "coverage_sha256": "5b4377f0c0b377489d4bd56c7d5143ded148436f0dfed6d6cfdf75aba08c0ab8",
+  "coverage_sha256": "f8786a2e1c25145d8460a42121652fac56bd3fa5661cf2c7801053392ef5d65b",
   "generated_at": "2026-09-03T00:42:42.163986+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "archer-1308",
   "published_files": {
     "data/csv/bytes/archer-1308-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "31db6fc7db66d41c95e6ce98aaca6a699bca0c4dd92347e5856efa140a49195f",
-    "docs/itemized/archer-1308-sample-cache-audit.md": "2374871539cf1a6c1685349236b1bf66aba54ec44d1f9c26b4729c649630ab1c",
+    "docs/itemized/archer-1308-sample-cache-audit.md": "cee314e40588ed9229df4fb470f3c1972ecc669a5d2468f5c4e5d1a54c49b510",
     "docs/itemized/figures/archer-1308-carto-4k.webp": "6f6bac3222de0ad38a8b376ddb01285be408c5e20d744e674ae7f65644808b89",
     "docs/itemized/figures/archer-1308-carto.png": "f65c53ef266bc9aab86711a44ef37d735ecfa794e71ee4e0298d8d072fd5dc61",
     "docs/itemized/figures/archer-1308-cumulative-detail-btiha-itemized-by-bytes.svg": "de7b16dc97ebd747cd54e618db5267819b9c975fe181d773a9abe225178666a7",

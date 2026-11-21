@@ -6,7 +6,7 @@
     "wikidata_id": "Q104857419",
     "wikipedia_url": "https://en.wikipedia.org/wiki/All_the_Old_Knives"
   },
-  "coverage_sha256": "a20b6243b33af03841fa89f66b6024a2cec7da68b5efb91f6c96178d6d258aac",
+  "coverage_sha256": "1f308f6fe2302b1f53092ff3969af369450818e842ced69226d0f4b6726101c5",
   "generated_at": "2026-09-03T00:32:22.792801+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "all-the-old-knives",
   "published_files": {
     "data/csv/bytes/all-the-old-knives-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "102e6ec8f35a08e62a918938593864bf0f8eaad87227b8f8e27a7efb7417fe04",
-    "docs/itemized/all-the-old-knives-sample-cache-audit.md": "4d92112a4211bf66ab5926d178e4887e8ce7929dd96132c6c263c1501507f5da",
+    "docs/itemized/all-the-old-knives-sample-cache-audit.md": "de2873af1445c0f067d9517df84036154e9ce9eb0ee2a1eb81668d6d49a3afcb",
     "docs/itemized/figures/all-the-old-knives-carto-4k.webp": "12e08a87bd3e809bad7fc360752418db37a6331cbcf3991f7b6a4b5b5efc090e",
     "docs/itemized/figures/all-the-old-knives-carto.png": "c554e0c02caf9aea0ebdf741ae54dd4f1a636794352a0a6b6612d8348f96b876",
     "docs/itemized/figures/all-the-old-knives-cumulative-detail-btiha-itemized-by-bytes.svg": "993fdebd65d501a078ee34fab099e2e02a66834711fe60be967a9ac90babf684",

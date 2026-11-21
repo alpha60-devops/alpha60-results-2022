@@ -6,7 +6,7 @@
     "wikidata_id": "Q104154217",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(miniseries)"
   },
-  "coverage_sha256": "a032fb778de093b8fd2ea3ecadf8452cf0e7c0d0602c91e0966329e067d97ae9",
+  "coverage_sha256": "cd15b399e0c974c3b4b9d69d17d956273454fa58f14fe70946412343c4f4c56e",
   "generated_at": "2026-09-03T02:13:32.478675+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/obi-wan-kenobi-106-data-lt-1080p.webp": "66c57442b733fcfe436089368cf95ba27f778eef5a94cb6fa119b1cb475eda1f",
     "docs/itemized/figures/obi-wan-kenobi-106-downloads-by-day-day.svg": "da42db2d890ba5a12d78ee7efce97681d932aabad7d01eaecd6bfca79f3026ce",
     "docs/itemized/figures/obi-wan-kenobi-106-downloads-by-week-obi-wan-kenobi-106-week.svg": "82d95acd7d5b1d3fd6bbf24d93874e651018bd13df1166c58d92d5f8d48269d8",
-    "docs/itemized/obi-wan-kenobi-106-sample-cache-audit.md": "24346cf1a2c4925d0fe92771c909d0446ed76a45795c16b94b617584501bb465",
+    "docs/itemized/obi-wan-kenobi-106-sample-cache-audit.md": "12cff19f3c62f179f31e61a5344ae6da15e31a02fafa4eaf0c9f2609e02e01b1",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

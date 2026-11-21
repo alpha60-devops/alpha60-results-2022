@@ -6,7 +6,7 @@
     "wikidata_id": "Q104007235",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building"
   },
-  "coverage_sha256": "8be8a81c262d0da5d29a2a4e3d9e7a129366dc58ee14c7c8ae75b64a31a2b292",
+  "coverage_sha256": "8802512b1144966424d7348fdaa806ae37fe9a6aaed22899ea7260af7f42f643",
   "generated_at": "2026-09-03T02:21:08.643748+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/only-murders-in-the-building-210-data-lt-1080p.webp": "fa94a17ed4f1663e700025337a0cdd9e3a6a82af0777c74daa858a174b03e7b6",
     "docs/itemized/figures/only-murders-in-the-building-210-downloads-by-day-day.svg": "96fab5030d84daf1b05c4e13e20be0a0bac2049694977ed9671af4372a9193b6",
     "docs/itemized/figures/only-murders-in-the-building-210-downloads-by-week-only-murders-in-the-building-210-week.svg": "281b8c866f7dbb4c261b870369d431e8d767f30ece8549d782c7e3ef7c21b64a",
-    "docs/itemized/only-murders-in-the-building-210-sample-cache-audit.md": "052130ace3ffbac7a1a0d1fc88b74bde7c3cead1edf7e61afcb0141f384a0e96",
+    "docs/itemized/only-murders-in-the-building-210-sample-cache-audit.md": "a8d45ac33c9fb58150ddaf6dbcae5dbc9119da1d1945b5764688d62fade88b1b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

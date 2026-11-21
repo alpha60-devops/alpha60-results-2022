@@ -6,7 +6,7 @@
     "wikidata_id": "Q96414952",
     "wikipedia_url": "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead"
   },
-  "coverage_sha256": "633a0c5a920a2958625f59d6f31b8abd4559ddf2dd94fe1a0027245c7739c1ee",
+  "coverage_sha256": "ef4eb9922544fb16fb27a965b3d739d9a815eee0afb34dff3e071d8706f596d7",
   "generated_at": "2026-09-03T00:28:03.065203+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "all-of-us-are-dead-01",
   "published_files": {
     "data/csv/bytes/all-of-us-are-dead-01-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "13473a43515ae89251b9239c56b68e9fdb7d2da4807385772ccfb72430d3db2d",
-    "docs/itemized/all-of-us-are-dead-01-sample-cache-audit.md": "96c78cd1916a226f8bb763998842278e0b16d4fe3e27cb536d16426a5f1657d6",
+    "docs/itemized/all-of-us-are-dead-01-sample-cache-audit.md": "373783b3a07e30871e0a3120196f057c4815ae54895fa8407eea62dcb802ba1e",
     "docs/itemized/figures/all-of-us-are-dead-01-carto-4k.webp": "3185a9cea216a3087e4a059b5c699b2c636637c18a90094d81968c33f304329a",
     "docs/itemized/figures/all-of-us-are-dead-01-carto.png": "4e5344962e8b28ea8ea2c93fb0e4cd37021e0a9fefb8684a106aa0e9435b8593",
     "docs/itemized/figures/all-of-us-are-dead-01-cumulative-detail-btiha-itemized-by-bytes.svg": "20dea5ad350c5abd86b6efc4b21e0de8bbc8f5c5d254eb3d2aa93f224763b2f7",

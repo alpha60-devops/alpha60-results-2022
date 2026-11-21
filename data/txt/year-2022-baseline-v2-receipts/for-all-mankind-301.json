@@ -6,7 +6,7 @@
     "wikidata_id": "Q54958409",
     "wikipedia_url": "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)"
   },
-  "coverage_sha256": "338c43e47f42e1e8d2d0ee1a2097739d744caa26169754de0074e73bbb00893a",
+  "coverage_sha256": "78deec0a366648c0638e6c079278668cfdd75fe077b57851489583a87f3cbf24",
   "generated_at": "2026-09-03T01:33:45.328981+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/for-all-mankind-301-data-lt-1080p.webp": "0d5f210bb85f54bd760792e48d7f6bcd137207013c2d77fee5e5d6aeea4c7ebd",
     "docs/itemized/figures/for-all-mankind-301-downloads-by-day-day.svg": "67ce5ead292af0c8564ccb1481cad48b184982b9e349728ca2c66066e07524cd",
     "docs/itemized/figures/for-all-mankind-301-downloads-by-week-for-all-mankind-301-week.svg": "45a57d24101eed46d51f512e4824dbf453d5dfba64d9504fec0b448257071977",
-    "docs/itemized/for-all-mankind-301-sample-cache-audit.md": "5c277dfecf09952239f4eef36e13d3307789dd27c38eed44d20ef3a8b628d92a",
+    "docs/itemized/for-all-mankind-301-sample-cache-audit.md": "b095771ea876e40532469cfb7bf5e81fd939f035c9c8cba793e018c36c3adbfd",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q83808444",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
   },
-  "coverage_sha256": "c00c64c65400ccd638f428c66d3410d8430d914c5880ebbf701e968f1b4863cd",
+  "coverage_sha256": "1487fd36929e8ccda581f4657e78804482c5437fe16c4eda637d6aad16b147db",
   "generated_at": "2026-09-03T01:19:52.901892+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "everything-everywhere-all-at-once",
   "published_files": {
     "data/csv/bytes/everything-everywhere-all-at-once-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "cc550b48f3306541833544687f4fc02d5c0026089af22fb112f10a6cbcc14364",
-    "docs/itemized/everything-everywhere-all-at-once-sample-cache-audit.md": "2039db8f514679b570a74fef1793a451aa91644ecd62811e7a63e05cf4c53da0",
+    "docs/itemized/everything-everywhere-all-at-once-sample-cache-audit.md": "c3ffc0f52b5cdfd8ac96ecfd34c106841b05f74b8b5be4d00826f5b2fe19d22a",
     "docs/itemized/figures/everything-everywhere-all-at-once-carto-4k.webp": "2b38aa9116935d8565cafaf5aeecc8fc54c4e94825d12d773a49743005e996de",
     "docs/itemized/figures/everything-everywhere-all-at-once-carto.png": "105a0eeaf5bd5549515b264e04cc3b93b9b7f38a6cae22b59845847cb2c7bf36",
     "docs/itemized/figures/everything-everywhere-all-at-once-cumulative-detail-btiha-itemized-by-bytes.svg": "acab7e7bdccceaa5842878e70def41cf90d67b10fe26a6def2cf643a83db1a72",

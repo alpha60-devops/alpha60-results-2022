@@ -6,7 +6,7 @@
     "wikidata_id": "Q106547128",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Paper_Girls_(TV_series)"
   },
-  "coverage_sha256": "41a080cc64cebe7284037e625bf8c97e4dee7e34484005aa4f5d6124c5f75bf2",
+  "coverage_sha256": "09a8026af2204c397e61c4366066fa96d7d5f257a484e0d209d76704d5c2445b",
   "generated_at": "2026-09-03T02:24:00.448183+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/paper-girls-01-data-lt-1080p.webp": "628fc41a6e81e25866c3023a161a417bb5f3fbc8937d08bd20677880bc424c18",
     "docs/itemized/figures/paper-girls-01-downloads-by-day-day.svg": "8b60133b9a7575d0938520516e401117ab697607bf5beb5cee2f7888bb746d71",
     "docs/itemized/figures/paper-girls-01-downloads-by-week-paper-girls-01-week.svg": "b459fe14e75d00b04ce1360fafeffb827f72c4e15de7192ae08f0d489447824a",
-    "docs/itemized/paper-girls-01-sample-cache-audit.md": "8c874c8917806fd454b4cb4ebde86f6aba65cc5d9a5b0e5bc8d4a37e2ee929bf",
+    "docs/itemized/paper-girls-01-sample-cache-audit.md": "6253625bcca6791f0bed0cf66665bf83d0ae40acb5dcba1795617c800468800e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

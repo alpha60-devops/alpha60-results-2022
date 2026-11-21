@@ -6,7 +6,7 @@
     "wikidata_id": "Q104396610",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Book_of_Boba_Fett"
   },
-  "coverage_sha256": "881ce000eef1ac27a84b1f0f8991e1a9d021cddad7332ed553c9f034bac2ef3c",
+  "coverage_sha256": "2344429bb6d523ea410711e1dce6087e7ead82f8d5db496f70a35708fa9d0691",
   "generated_at": "2026-09-03T00:51:10.767834+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "book-of-boba-fett-107",
   "published_files": {
     "data/csv/bytes/book-of-boba-fett-107-cumulative-detail.2022-btiha-itemized-by-bytes.csv": "d6797da08312a09ac5d11fa861bca56f8f9cf611a9458cf08dc9b49b64803e1f",
-    "docs/itemized/book-of-boba-fett-107-sample-cache-audit.md": "f67ec7a91eb69f4ef78170354855939fd323eacafec6a40856e8a915cfa24375",
+    "docs/itemized/book-of-boba-fett-107-sample-cache-audit.md": "aecda8a9e021dbdeaba82688967275b30a2df15cb59643cd5433275c0c4c0ecd",
     "docs/itemized/figures/book-of-boba-fett-107-carto-4k.webp": "537d0346c4d86d30b9b010aec6a30e6d7edb8632219736f7f472113af7c35424",
     "docs/itemized/figures/book-of-boba-fett-107-carto.png": "a214827dddfdc5366675802a06452a06a1f7f58699f75c2102e3e8b8b7e31052",
     "docs/itemized/figures/book-of-boba-fett-107-cumulative-detail-btiha-itemized-by-bytes.svg": "d7475e4a771200aae0141dbc62df66d4aa1d0ad4bdeccd8e750845b6a7fe1c57",

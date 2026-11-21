@@ -6,7 +6,7 @@
     "wikidata_id": "Q85808050",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Old_Man_(TV_series)"
   },
-  "coverage_sha256": "ef8b7b9c4e525d69636f1c8aed3c1822a27b2f4cf33e66db62dbf5c483fa792f",
+  "coverage_sha256": "4ce1b1cc253317d64931e2b55dc360842171162bf4fd7a35a15fdcc8b54f1ca3",
   "generated_at": "2026-09-03T02:16:17.781875+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/old-man-107-data-lt-1080p.webp": "85fdbd39a66558b72934b0087cc42afe2bc4931687b1bcf8d9177558c002fd20",
     "docs/itemized/figures/old-man-107-downloads-by-day-day.svg": "14b7f3dd2ed4eca3b048b207b269a773c3c3476f6bfe2c55b886c3b7692e4054",
     "docs/itemized/figures/old-man-107-downloads-by-week-old-man-107-week.svg": "da424d0c85e7339f8911e363d3026a74c406845bf604c6d4734232f738ce0b20",
-    "docs/itemized/old-man-107-sample-cache-audit.md": "dde2e6e9a6ec640fb1b8a3c06e39ec480960875b7210dae99778c2ec103ec3df",
+    "docs/itemized/old-man-107-sample-cache-audit.md": "7c240337025a08b36e7c60a792b201e41c5b6ad4240dca8f1ef19fd209f7f8f9",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

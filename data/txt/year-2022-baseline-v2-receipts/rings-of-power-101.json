@@ -6,7 +6,7 @@
     "wikidata_id": "Q59149852",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
   },
-  "coverage_sha256": "cb990ad7ced5bc654302038dea4fde1e70c388fda732c47bb61fb8d130dff7f2",
+  "coverage_sha256": "5bd454e97c52020d2631a17c87dfd6fe7c46adc1e227facaee115d94451b1917",
   "generated_at": "2026-09-03T03:17:29.787908+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/rings-of-power-101-data-lt-1080p.webp": "e63b6aa6c7effff8542c733551e8ae18deb7f031c5b66b788643839428ffdeeb",
     "docs/itemized/figures/rings-of-power-101-downloads-by-day-day.svg": "50d5ffc767503fed8d6c5357d385442a2fccda30b2edbc279c2c3b23dd49ef9d",
     "docs/itemized/figures/rings-of-power-101-downloads-by-week-rings-of-power-101-week.svg": "060e7fa24c53316b361f44cf48db54ca7cdcb88e0dedc132397862a3fcc9559e",
-    "docs/itemized/rings-of-power-101-sample-cache-audit.md": "e5f405c7014d60086b235edba0c1cdae7043caaf0e6e99cf08def9a91437593e",
+    "docs/itemized/rings-of-power-101-sample-cache-audit.md": "dda00df542bfa372fca1a2103ceaae772210c8c17b700997a84ec57b3408596e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

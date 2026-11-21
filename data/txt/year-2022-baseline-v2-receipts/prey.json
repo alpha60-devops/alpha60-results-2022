@@ -6,7 +6,7 @@
     "wikidata_id": "Q108329738",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Prey_(2022_film)"
   },
-  "coverage_sha256": "d8dd209dec15b864982cc3357d9c9acf2bc21a426f90ea0a5dc5dc9459b9cb5a",
+  "coverage_sha256": "ef5e7c1e99ef5f6b9df60fc88d35e1b94e8d740aa59a6018ea5fc5897d551a99",
   "generated_at": "2026-09-03T02:52:40.556272+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/prey-data-lt-1080p.webp": "5c4c6a3d3efd9141c7ffe41c86c4d0055193cc19eb7fd6e450d6532962a13deb",
     "docs/itemized/figures/prey-downloads-by-day-day.svg": "8b953f3a848500d58bb920906d1d5cd4055aab19c3b936c210be1970e3e9411a",
     "docs/itemized/figures/prey-downloads-by-week-prey-week.svg": "79eec65d51120e3b052652d0ed948c7f46f49e259ab01b754f614c9d7c1edcf6",
-    "docs/itemized/prey-sample-cache-audit.md": "490585ac0b8c23f2b58242df328580cfc99a085df5a6943e2cd28dfa58fb1cb7",
+    "docs/itemized/prey-sample-cache-audit.md": "acc3eb4ecbb3704ed0fd6b79a783779a378448bfd9634488e6644d80cf9cf73b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-02T04:14:15Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/house-of-the-dragon-103.xz`
 - Hour directories: 2663
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 22 (24 missing hours)
 - Missing days: 0
