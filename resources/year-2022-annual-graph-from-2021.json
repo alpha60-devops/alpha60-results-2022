@@ -1,0 +1,928 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2022,
+  "source_year": 2021,
+  "source_revision": "3742ef54478014f9a15fe46bde9e480c995e9590",
+  "input_sha256": "241e0bd5b34e5197954b452b41aee829a326c0c7cad067c89437964973be254c",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "beatles-get-back": {
+      "title": "The Beatles: Get Back",
+      "audit": "docs/itemized/beatles-get-back-sample-cache-audit.md",
+      "weekly_product": "data/json/beatles-get-back-week.json",
+      "weekly_blob": "68a46cda39015504c5895a2a2679824a47c7794a",
+      "weeks": [
+        [
+          2,
+          7,
+          3472002
+        ],
+        [
+          3,
+          8,
+          3727980
+        ],
+        [
+          4,
+          9,
+          3975656
+        ],
+        [
+          5,
+          10,
+          4224631
+        ],
+        [
+          6,
+          11,
+          4348552
+        ],
+        [
+          7,
+          12,
+          4583713
+        ],
+        [
+          8,
+          13,
+          4777282
+        ],
+        [
+          9,
+          14,
+          4960380
+        ],
+        [
+          10,
+          15,
+          5148175
+        ]
+      ]
+    },
+    "blade-runner-black-lotus-101": {
+      "title": "Blade Runner Black Lotus",
+      "audit": "docs/itemized/blade-runner-black-lotus-101-sample-cache-audit.md",
+      "weekly_product": "data/json/blade-runner-black-lotus-101-week.json",
+      "weekly_blob": "0096edb2cbc304b270e62795b630e8b0259d24ec",
+      "weeks": [
+        [
+          1,
+          8,
+          944442
+        ],
+        [
+          2,
+          9,
+          1043066
+        ],
+        [
+          3,
+          10,
+          1158416
+        ]
+      ]
+    },
+    "cowboy-bebop-2021-01": {
+      "title": "Cowboy Bebop 2021",
+      "audit": "docs/itemized/cowboy-bebop-2021-01-sample-cache-audit.md",
+      "weekly_product": "data/json/cowboy-bebop-2021-01-week.json",
+      "weekly_blob": "1d7dcd9605c96f24b9b9631f08dec9df8466dc7b",
+      "weeks": [
+        [
+          2,
+          8,
+          3243236
+        ],
+        [
+          3,
+          9,
+          3518306
+        ],
+        [
+          4,
+          10,
+          3813772
+        ]
+      ]
+    },
+    "dont-look-up": {
+      "title": "Don't Look Up",
+      "audit": "docs/itemized/dont-look-up-sample-cache-audit.md",
+      "weekly_product": "data/json/dont-look-up-week.json",
+      "weekly_blob": "29abf49a36a91c3741e2f9400c13a93819c5c484",
+      "weeks": [
+        [
+          2,
+          3,
+          6793611
+        ],
+        [
+          3,
+          4,
+          8099772
+        ],
+        [
+          4,
+          5,
+          9176188
+        ],
+        [
+          5,
+          6,
+          10070523
+        ],
+        [
+          6,
+          7,
+          10844625
+        ],
+        [
+          7,
+          8,
+          11538965
+        ],
+        [
+          8,
+          9,
+          12160982
+        ],
+        [
+          9,
+          10,
+          12725091
+        ],
+        [
+          10,
+          11,
+          13287152
+        ],
+        [
+          11,
+          12,
+          13840125
+        ],
+        [
+          12,
+          13,
+          14359783
+        ],
+        [
+          13,
+          14,
+          14879882
+        ],
+        [
+          14,
+          15,
+          15366097
+        ]
+      ]
+    },
+    "dune-2021": {
+      "title": "Dune 2021: Part One",
+      "audit": "docs/itemized/dune-2021-sample-cache-audit.md",
+      "weekly_product": "data/json/dune-2021-week.json",
+      "weekly_blob": "ec2cc99a67fb320df2825dd02be799b9d34c52d4",
+      "weeks": [
+        [
+          1,
+          12,
+          26241988
+        ],
+        [
+          2,
+          13,
+          27329334
+        ],
+        [
+          3,
+          14,
+          28280991
+        ],
+        [
+          4,
+          15,
+          29207913
+        ],
+        [
+          5,
+          16,
+          30054094
+        ],
+        [
+          6,
+          17,
+          30925698
+        ],
+        [
+          7,
+          18,
+          31684886
+        ],
+        [
+          8,
+          19,
+          32367268
+        ],
+        [
+          9,
+          20,
+          33020746
+        ],
+        [
+          10,
+          21,
+          33706080
+        ],
+        [
+          11,
+          22,
+          34364408
+        ],
+        [
+          12,
+          23,
+          35004220
+        ],
+        [
+          13,
+          24,
+          35753482
+        ],
+        [
+          14,
+          25,
+          36404922
+        ],
+        [
+          15,
+          26,
+          37014799
+        ]
+      ]
+    },
+    "expanse-601": {
+      "title": "The Expanse (expanse-601)",
+      "audit": "docs/itemized/expanse-601-sample-cache-audit.md",
+      "weekly_product": "data/json/expanse-601-week.json",
+      "weekly_blob": "ef735096e8567122b3bc924c145b624414c7a90d",
+      "weeks": [
+        [
+          2,
+          5,
+          1640501
+        ],
+        [
+          3,
+          6,
+          1870759
+        ],
+        [
+          4,
+          7,
+          2055863
+        ],
+        [
+          5,
+          8,
+          2185809
+        ],
+        [
+          6,
+          9,
+          2352480
+        ],
+        [
+          7,
+          10,
+          2503417
+        ],
+        [
+          8,
+          11,
+          2641223
+        ]
+      ]
+    },
+    "harder-they-fall": {
+      "title": "The Harder They Fall",
+      "audit": "docs/itemized/harder-they-fall-sample-cache-audit.md",
+      "weekly_product": "data/json/harder-they-fall-week.json",
+      "weekly_blob": "f87e9c6288d1a59cd0aac6227abb446bf38acce9",
+      "weeks": [
+        [
+          1,
+          10,
+          3467069
+        ]
+      ]
+    },
+    "invasion-101": {
+      "title": "Invasion",
+      "audit": "docs/itemized/invasion-101-sample-cache-audit.md",
+      "weekly_product": "data/json/invasion-101-week.json",
+      "weekly_blob": "ab8b0bf2bc5de43628ea139de7ebd34efb05fc34",
+      "weeks": [
+        [
+          2,
+          12,
+          3653946
+        ],
+        [
+          3,
+          13,
+          3768956
+        ],
+        [
+          4,
+          14,
+          3786938
+        ]
+      ]
+    },
+    "matrix-resurrections": {
+      "title": "The Matrix Resurrections (2021)",
+      "audit": "docs/itemized/matrix-resurrections-sample-cache-audit.md",
+      "weekly_product": "data/json/matrix-resurrections-week.json",
+      "weekly_blob": "ab6222f812ce7ea25ff7d93ad4002c804b99a3a5",
+      "weeks": [
+        [
+          1,
+          3,
+          16447321
+        ],
+        [
+          2,
+          4,
+          18904414
+        ],
+        [
+          3,
+          5,
+          21138831
+        ],
+        [
+          4,
+          6,
+          22993604
+        ],
+        [
+          5,
+          7,
+          24559233
+        ],
+        [
+          6,
+          8,
+          25954550
+        ],
+        [
+          7,
+          9,
+          27179610
+        ],
+        [
+          8,
+          10,
+          28238926
+        ],
+        [
+          9,
+          11,
+          29260811
+        ],
+        [
+          10,
+          12,
+          30274226
+        ],
+        [
+          11,
+          13,
+          31245418
+        ],
+        [
+          12,
+          14,
+          32125311
+        ],
+        [
+          13,
+          15,
+          32959546
+        ],
+        [
+          14,
+          16,
+          33737014
+        ],
+        [
+          15,
+          17,
+          34492375
+        ],
+        [
+          16,
+          18,
+          35170104
+        ],
+        [
+          17,
+          19,
+          35838267
+        ],
+        [
+          18,
+          20,
+          36488685
+        ],
+        [
+          19,
+          21,
+          37138407
+        ],
+        [
+          20,
+          22,
+          37737296
+        ],
+        [
+          21,
+          23,
+          38328191
+        ],
+        [
+          22,
+          24,
+          38913801
+        ],
+        [
+          23,
+          25,
+          39450544
+        ],
+        [
+          24,
+          26,
+          39978567
+        ]
+      ]
+    },
+    "money-heist-05.2": {
+      "title": "La Casa De Papel aka Money Heist (money-heist-05.2)",
+      "audit": "docs/itemized/money-heist-05.2-sample-cache-audit.md",
+      "weekly_product": "data/json/money-heist-05.2-week.json",
+      "weekly_blob": "6327e7756acd9a9fa20f6fb03400d3300d6967cf",
+      "weeks": [
+        [
+          2,
+          6,
+          3785089
+        ],
+        [
+          3,
+          7,
+          4090564
+        ],
+        [
+          4,
+          8,
+          4372943
+        ],
+        [
+          5,
+          9,
+          4646495
+        ],
+        [
+          6,
+          10,
+          4903379
+        ],
+        [
+          7,
+          11,
+          5154264
+        ],
+        [
+          8,
+          12,
+          5370222
+        ],
+        [
+          9,
+          13,
+          5585475
+        ],
+        [
+          10,
+          14,
+          5810715
+        ],
+        [
+          11,
+          15,
+          6037144
+        ]
+      ]
+    },
+    "mother-android": {
+      "title": "Mother/Android",
+      "audit": "docs/itemized/mother-android-sample-cache-audit.md",
+      "weekly_product": "data/json/mother-android-week.json",
+      "weekly_blob": "834ed874c37f9a580a0df03a3757a1d6980bf0d7",
+      "weeks": [
+        [
+          2,
+          4,
+          1408042
+        ],
+        [
+          3,
+          5,
+          1664842
+        ],
+        [
+          4,
+          6,
+          1885407
+        ],
+        [
+          5,
+          7,
+          2077604
+        ],
+        [
+          6,
+          8,
+          2233918
+        ],
+        [
+          7,
+          9,
+          2376198
+        ],
+        [
+          8,
+          10,
+          2509074
+        ],
+        [
+          9,
+          11,
+          2509795
+        ]
+      ]
+    },
+    "narcos-mexico-03": {
+      "title": "Narcos Mexico",
+      "audit": "docs/itemized/narcos-mexico-03-sample-cache-audit.md",
+      "weekly_product": "data/json/narcos-mexico-03-week.json",
+      "weekly_blob": "26437dec08cbcfb7ddb1bd7f17de8d4eab0ef792",
+      "weeks": [
+        [
+          2,
+          10,
+          2065352
+        ]
+      ]
+    },
+    "no-time-to-die": {
+      "title": "No Time To Die",
+      "audit": "docs/itemized/no-time-to-die-sample-cache-audit.md",
+      "weekly_product": "data/json/no-time-to-die-week.json",
+      "weekly_blob": "958bbf6a8e08130bd6bd49e23defaf9191dce702",
+      "weeks": [
+        [
+          1,
+          9,
+          21412357
+        ],
+        [
+          2,
+          10,
+          22471513
+        ],
+        [
+          3,
+          11,
+          23393224
+        ],
+        [
+          4,
+          12,
+          24253152
+        ],
+        [
+          5,
+          13,
+          25046529
+        ],
+        [
+          6,
+          14,
+          25789098
+        ],
+        [
+          7,
+          15,
+          26474341
+        ],
+        [
+          8,
+          16,
+          27075288
+        ]
+      ]
+    },
+    "one-piece-98x": {
+      "title": "One Piece 98x",
+      "audit": "docs/itemized/one-piece-98x-sample-cache-audit.md",
+      "weekly_product": "data/json/one-piece-98x-week.json",
+      "weekly_blob": "9a7c3244581a42b3454f7c054247ddca042db130",
+      "weeks": [
+        [
+          1,
+          17,
+          7676677
+        ],
+        [
+          2,
+          18,
+          8189215
+        ],
+        [
+          3,
+          19,
+          8715336
+        ],
+        [
+          4,
+          20,
+          9227380
+        ],
+        [
+          5,
+          21,
+          9694767
+        ],
+        [
+          6,
+          22,
+          10206696
+        ],
+        [
+          7,
+          23,
+          10659721
+        ],
+        [
+          8,
+          24,
+          11089463
+        ],
+        [
+          9,
+          25,
+          11533583
+        ],
+        [
+          10,
+          26,
+          11725588
+        ]
+      ]
+    },
+    "princess-switch-3": {
+      "title": "The Princess Switch 3",
+      "audit": "docs/itemized/princess-switch-3-sample-cache-audit.md",
+      "weekly_product": "data/json/princess-switch-3-week.json",
+      "weekly_blob": "1412e448837a302a65ab791e4bfce1599b79265e",
+      "weeks": [
+        [
+          2,
+          8,
+          623674
+        ],
+        [
+          3,
+          9,
+          689334
+        ],
+        [
+          4,
+          10,
+          754692
+        ]
+      ]
+    },
+    "shang-chi-and-the-legend-of-the-ten-rings": {
+      "title": "Shang Chi and the Legend of the Ten Rings",
+      "audit": "docs/itemized/shang-chi-and-the-legend-of-the-ten-rings-sample-cache-audit.md",
+      "weekly_product": "data/json/shang-chi-and-the-legend-of-the-ten-rings-week.json",
+      "weekly_blob": "c6c4a7713b278c6b129d0cbdc40ca4782e308c24",
+      "weeks": [
+        [
+          1,
+          9,
+          25485879
+        ],
+        [
+          2,
+          10,
+          26800641
+        ],
+        [
+          3,
+          11,
+          27951153
+        ],
+        [
+          4,
+          12,
+          29004226
+        ],
+        [
+          5,
+          13,
+          29951343
+        ],
+        [
+          6,
+          14,
+          30858398
+        ],
+        [
+          7,
+          15,
+          31679280
+        ],
+        [
+          8,
+          16,
+          32459200
+        ],
+        [
+          9,
+          17,
+          33222384
+        ],
+        [
+          10,
+          18,
+          34030054
+        ],
+        [
+          11,
+          19,
+          34801206
+        ],
+        [
+          12,
+          20,
+          35526467
+        ],
+        [
+          13,
+          21,
+          36252586
+        ],
+        [
+          14,
+          22,
+          36872153
+        ],
+        [
+          15,
+          23,
+          37483841
+        ],
+        [
+          16,
+          24,
+          38065761
+        ],
+        [
+          17,
+          25,
+          38631943
+        ],
+        [
+          18,
+          26,
+          39192448
+        ],
+        [
+          19,
+          27,
+          39205604
+        ]
+      ]
+    },
+    "suicide-squad-2021": {
+      "title": "Suicide Squad",
+      "audit": "docs/itemized/suicide-squad-2021-sample-cache-audit.md",
+      "weekly_product": "data/json/suicide-squad-2021-week.json",
+      "weekly_blob": "39f68a55cf64a3cfe28689c55e230f8cf1e12686",
+      "weeks": [
+        [
+          2,
+          23,
+          30498408
+        ],
+        [
+          3,
+          24,
+          30925958
+        ],
+        [
+          4,
+          25,
+          31321243
+        ],
+        [
+          5,
+          26,
+          31618026
+        ]
+      ]
+    },
+    "witcher-02": {
+      "title": "Witcher",
+      "audit": "docs/itemized/witcher-02-sample-cache-audit.md",
+      "weekly_product": "data/json/witcher-02-week.json",
+      "weekly_blob": "54fbe582218b3a39742a7786f7d2f6ef946575d9",
+      "weeks": [
+        [
+          1,
+          4,
+          8087669
+        ],
+        [
+          2,
+          5,
+          8992829
+        ],
+        [
+          3,
+          6,
+          9765911
+        ],
+        [
+          4,
+          7,
+          10435995
+        ],
+        [
+          5,
+          8,
+          11022516
+        ],
+        [
+          6,
+          9,
+          11553251
+        ],
+        [
+          7,
+          10,
+          12037171
+        ],
+        [
+          8,
+          11,
+          12466156
+        ],
+        [
+          9,
+          12,
+          12882303
+        ],
+        [
+          10,
+          13,
+          13288560
+        ],
+        [
+          11,
+          14,
+          13691376
+        ],
+        [
+          12,
+          15,
+          14085801
+        ],
+        [
+          13,
+          16,
+          14483427
+        ]
+      ]
+    }
+  }
+}

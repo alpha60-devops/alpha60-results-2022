@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2022,
-  "source_revision": "152b2f46bea2872ecff270564554177a0150fd21",
-  "input_sha256": "3fb960f4e1665f64ce417c3725bf0da2201acb9e6d4163a8557cc290a1796f5c",
+  "source_revision": "13773541841e045be009f69ed41279f1e7a96208",
+  "input_sha256": "18eee84ff27bc40ef5f553565978353828aa6b03ac637d7b2c6e8f08a1278918",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -41,7 +41,7 @@
       40000000
     ]
   },
-  "observations": 791,
+  "observations": 945,
   "coverage": {
     "abbott-elementary-113": {
       "audit": "docs/itemized/abbott-elementary-113-sample-cache-audit.html",
@@ -525,6 +525,148 @@
       "weeks": 1,
       "first_week": 49,
       "last_week": 49
+    },
+    "beatles-get-back": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/beatles-get-back-sample-cache-audit.html",
+      "title": "The Beatles: Get Back",
+      "weeks": 9,
+      "first_week": 2,
+      "last_week": 10
+    },
+    "blade-runner-black-lotus-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/blade-runner-black-lotus-101-sample-cache-audit.html",
+      "title": "Blade Runner Black Lotus",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "cowboy-bebop-2021-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/cowboy-bebop-2021-01-sample-cache-audit.html",
+      "title": "Cowboy Bebop 2021",
+      "weeks": 3,
+      "first_week": 2,
+      "last_week": 4
+    },
+    "dont-look-up": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/dont-look-up-sample-cache-audit.html",
+      "title": "Don't Look Up",
+      "weeks": 13,
+      "first_week": 2,
+      "last_week": 14
+    },
+    "dune-2021": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/dune-2021-sample-cache-audit.html",
+      "title": "Dune 2021: Part One",
+      "weeks": 15,
+      "first_week": 1,
+      "last_week": 15
+    },
+    "expanse-601": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/expanse-601-sample-cache-audit.html",
+      "title": "The Expanse (expanse-601)",
+      "weeks": 7,
+      "first_week": 2,
+      "last_week": 8
+    },
+    "harder-they-fall": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/harder-they-fall-sample-cache-audit.html",
+      "title": "The Harder They Fall",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "invasion-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/invasion-101-sample-cache-audit.html",
+      "title": "Invasion",
+      "weeks": 3,
+      "first_week": 2,
+      "last_week": 4
+    },
+    "matrix-resurrections": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/matrix-resurrections-sample-cache-audit.html",
+      "title": "The Matrix Resurrections (2021)",
+      "weeks": 24,
+      "first_week": 1,
+      "last_week": 24
+    },
+    "money-heist-05.2": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/money-heist-05.2-sample-cache-audit.html",
+      "title": "La Casa De Papel aka Money Heist (money-heist-05.2)",
+      "weeks": 10,
+      "first_week": 2,
+      "last_week": 11
+    },
+    "mother-android": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/mother-android-sample-cache-audit.html",
+      "title": "Mother/Android",
+      "weeks": 8,
+      "first_week": 2,
+      "last_week": 9
+    },
+    "narcos-mexico-03": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/narcos-mexico-03-sample-cache-audit.html",
+      "title": "Narcos Mexico",
+      "weeks": 1,
+      "first_week": 2,
+      "last_week": 2
+    },
+    "no-time-to-die": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/no-time-to-die-sample-cache-audit.html",
+      "title": "No Time To Die",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "one-piece-98x": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/one-piece-98x-sample-cache-audit.html",
+      "title": "One Piece 98x",
+      "weeks": 10,
+      "first_week": 1,
+      "last_week": 10
+    },
+    "princess-switch-3": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/princess-switch-3-sample-cache-audit.html",
+      "title": "The Princess Switch 3",
+      "weeks": 3,
+      "first_week": 2,
+      "last_week": 4
+    },
+    "shang-chi-and-the-legend-of-the-ten-rings": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/shang-chi-and-the-legend-of-the-ten-rings-sample-cache-audit.html",
+      "title": "Shang Chi and the Legend of the Ten Rings",
+      "weeks": 19,
+      "first_week": 1,
+      "last_week": 19
+    },
+    "suicide-squad-2021": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/suicide-squad-2021-sample-cache-audit.html",
+      "title": "Suicide Squad",
+      "weeks": 4,
+      "first_week": 2,
+      "last_week": 5
+    },
+    "witcher-02": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/witcher-02-sample-cache-audit.html",
+      "title": "Witcher",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    }
+  },
+  "sources": {
+    "2022": {
+      "revision": "13773541841e045be009f69ed41279f1e7a96208",
+      "input_sha256": "3fb960f4e1665f64ce417c3725bf0da2201acb9e6d4163a8557cc290a1796f5c",
+      "series": 69,
+      "observations": 791
+    },
+    "2021": {
+      "revision": "3742ef54478014f9a15fe46bde9e480c995e9590",
+      "input_sha256": "241e0bd5b34e5197954b452b41aee829a326c0c7cad067c89437964973be254c",
+      "snapshot": "resources/year-2022-annual-graph-from-2021.json",
+      "snapshot_sha256": "e648f1ba6e6e62459e78fa42732e021463fc8675fc7fab3d57027047d36304a7",
+      "series": 18,
+      "observations": 154
     }
   }
 }

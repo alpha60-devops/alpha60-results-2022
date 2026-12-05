@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" id="year-2022-annual-graph" x="0px" y="0px" width="1920.000000px" height="1080.000000px" viewBox="0 0 1920.000000 1080.000000" enable-background="new 0 0 1920.000000 1080.000000" role="group" class="analysis-svg" data-renderer="izzi" aria-label="2022 weekly downloaders. Weekly downloader counts for 69 media objects in 2022.">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" id="year-2022-annual-graph" x="0px" y="0px" width="1920.000000px" height="1080.000000px" viewBox="0 0 1920.000000 1080.000000" enable-background="new 0 0 1920.000000 1080.000000" role="group" class="analysis-svg" data-renderer="izzi" aria-label="2022 weekly downloaders. Weekly downloader counts for 87 media objects in 2022.">
 <title>2022 weekly downloaders</title>
  <style type="text/css">
 @font-face {
@@ -4478,5 +4478,841 @@ yellowstone-505 · Week 49 · 232,701 downloaders
 </title>
  </circle>
  <g class="series-label" paint-order="stroke" data-label-week="49.00000"><text x="1603.076923" y="876.276789" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> yellowstone-505</text>
- </g></g><text x="960.000000" y="1052.000000" font-family="Atkinson Hyperlegible" font-size="17.000000pt" text-anchor="middle" text-align="center" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> 69 media objects with weekly results</text>
- </g><desc>Weekly downloader counts for 69 media objects in 2022.</desc></svg>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:3472002 3:3727980 4:3975656 5:4224631 6:4348552 7:4583713 8:4777282 9:4960380 10:5148175" role="group" aria-label="beatles-get-back" data-series="beatles-get-back" data-collection-key="beatles-get-back"> <g id="year-2022-annual-graph-polyline-panel-0-series-69-2164">
+<polyline points="229.231,824.448 258.462,820.352 287.692,816.39 316.923,812.406 346.154,810.423 375.385,806.661 404.615,803.563 433.846,800.634 463.077,797.629 " stroke-linecap="round" style="fill:rgb(0,127,120); fill-opacity:0; stroke:rgb(0,127,120); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="824.447971" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 2 · 3,472,002 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="820.352324" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 3 · 3,727,980 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="816.389509" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 4 · 3,975,656 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="812.405906" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 5 · 4,224,631 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="810.423168" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 6 · 4,348,552 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="806.660592" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 7 · 4,583,713 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="803.563492" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 8 · 4,777,282 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="800.633922" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 9 · 4,960,380 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="797.629206" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+beatles-get-back · Week 10 · 5,148,175 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="10.00000"><text x="463.076923" y="797.629206" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> beatles-get-back</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:944442 2:1043066 3:1158416" role="group" aria-label="blade-runner-black-lotus-101" data-series="blade-runner-black-lotus-101" data-collection-key="blade-runner-black-lotus-101"> <g id="year-2022-annual-graph-polyline-panel-0-series-70-2187">
+<polyline points="200,864.889 229.231,863.311 258.462,861.465 " stroke-linecap="round" style="fill:rgb(23,91,140); fill-opacity:0; stroke:rgb(23,91,140); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="864.888931" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+blade-runner-black-lotus-101 · Week 1 · 944,442 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="863.310950" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+blade-runner-black-lotus-101 · Week 2 · 1,043,066 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="861.465349" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+blade-runner-black-lotus-101 · Week 3 · 1,158,416 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="3.00000"><text x="258.461538" y="861.465349" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> blade-runner-black-lotus-101</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:3243236 3:3518306 4:3813772" role="group" aria-label="cowboy-bebop-2021-01" data-series="cowboy-bebop-2021-01" data-collection-key="cowboy-bebop-2021-01"> <g id="year-2022-annual-graph-polyline-panel-0-series-71-2198">
+<polyline points="229.231,828.108 258.462,823.707 287.692,818.98 " stroke-dasharray="8 4" stroke-linecap="round" style="fill:rgb(155,67,24); fill-opacity:0; stroke:rgb(155,67,24); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="828.108228" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+cowboy-bebop-2021-01 · Week 2 · 3,243,236 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="823.707104" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+cowboy-bebop-2021-01 · Week 3 · 3,518,306 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="818.979649" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+cowboy-bebop-2021-01 · Week 4 · 3,813,772 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="4.00000"><text x="287.692308" y="818.979649" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> cowboy-bebop-2021-01</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:6793611 3:8099772 4:9176188 5:10070523 6:10844625 7:11538965 8:12160982 9:12725091 10:13287152 11:13840125 12:14359783 13:14879882 14:15366097" role="group" aria-label="dont-look-up" data-series="dont-look-up" data-collection-key="dont-look-up"> <g id="year-2022-annual-graph-polyline-panel-0-series-72-2209">
+<polyline points="229.231,771.302 258.462,750.404 287.692,733.181 316.923,718.872 346.154,706.486 375.385,695.377 404.615,685.424 433.846,676.399 463.077,667.406 492.308,658.558 521.538,650.243 550.769,641.922 580,634.142 " stroke-dasharray="2 4" stroke-linecap="round" style="fill:rgb(96,106,36); fill-opacity:0; stroke:rgb(96,106,36); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="771.302224" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 2 · 6,793,611 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="750.403648" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 3 · 8,099,772 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="733.180996" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 4 · 9,176,188 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="718.871634" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 5 · 10,070,523 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="706.486005" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 6 · 10,844,625 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="695.376566" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 7 · 11,538,965 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="685.424290" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 8 · 12,160,982 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="676.398548" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 9 · 12,725,091 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="667.405568" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 10 · 13,287,152 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="658.558000" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 11 · 13,840,125 downloaders
+</title>
+ </circle>
+ <circle cx="521.538462" cy="650.243477" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="12" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 12 · 14,359,783 downloaders
+</title>
+ </circle>
+ <circle cx="550.769231" cy="641.921888" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="13" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 13 · 14,879,882 downloaders
+</title>
+ </circle>
+ <circle cx="580.000000" cy="634.142450" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="14" role="img" tabindex="-1">
+<title>
+dont-look-up · Week 14 · 15,366,097 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="14.00000"><text x="580.000000" y="634.142450" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> dont-look-up</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:26241988 2:27329334 3:28280991 4:29207913 5:30054094 6:30925698 7:31684886 8:32367268 9:33020746 10:33706080 11:34364408 12:35004220 13:35753482 14:36404922 15:37014799" role="group" aria-label="dune-2021" data-series="dune-2021" data-collection-key="dune-2021"> <g id="year-2022-annual-graph-polyline-panel-0-series-73-2240">
+<polyline points="200,460.128 229.231,442.731 258.462,427.504 287.692,412.673 316.923,399.134 346.154,385.189 375.385,373.042 404.615,362.124 433.846,351.668 463.077,340.703 492.308,330.169 521.538,319.932 550.769,307.944 580,297.521 609.231,287.763 " stroke-dasharray="8 3 2 3" stroke-linecap="round" style="fill:rgb(77,64,93); fill-opacity:0; stroke:rgb(77,64,93); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="460.128193" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 1 · 26,241,988 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="442.730658" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 2 · 27,329,334 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="427.504146" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 3 · 28,280,991 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="412.673393" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 4 · 29,207,913 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="399.134498" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 5 · 30,054,094 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="385.188834" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 6 · 30,925,698 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="373.041830" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 7 · 31,684,886 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="362.123716" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 8 · 32,367,268 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="351.668070" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 9 · 33,020,746 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="340.702724" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 10 · 33,706,080 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="330.169476" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 11 · 34,364,408 downloaders
+</title>
+ </circle>
+ <circle cx="521.538462" cy="319.932484" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="12" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 12 · 35,004,220 downloaders
+</title>
+ </circle>
+ <circle cx="550.769231" cy="307.944288" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="13" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 13 · 35,753,482 downloaders
+</title>
+ </circle>
+ <circle cx="580.000000" cy="297.521248" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="14" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 14 · 36,404,922 downloaders
+</title>
+ </circle>
+ <circle cx="609.230769" cy="287.763221" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="15" role="img" tabindex="-1">
+<title>
+dune-2021 · Week 15 · 37,014,799 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="15.00000"><text x="609.230769" y="287.763221" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> dune-2021</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:1640501 3:1870759 4:2055863 5:2185809 6:2352480 7:2503417 8:2641223" role="group" aria-label="expanse-601" data-series="expanse-601" data-collection-key="expanse-601"> <g id="year-2022-annual-graph-polyline-panel-0-series-74-2275">
+<polyline points="229.231,853.752 258.462,850.068 287.692,847.106 316.923,845.027 346.154,842.36 375.385,839.945 404.615,837.74 " stroke-dasharray="9 4" stroke-linecap="round" style="fill:rgb(140,65,109); fill-opacity:0; stroke:rgb(140,65,109); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="853.751986" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 2 · 1,640,501 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="850.067862" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 3 · 1,870,759 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="847.106197" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 4 · 2,055,863 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="845.027056" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 5 · 2,185,809 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="842.360320" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 6 · 2,352,480 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="839.945334" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 7 · 2,503,417 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="837.740434" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+expanse-601 · Week 8 · 2,641,223 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="8.00000"><text x="404.615385" y="837.740434" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> expanse-601</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:3467069" role="group" aria-label="harder-they-fall" data-series="harder-they-fall" data-collection-key="harder-they-fall"> <circle cx="200.000000" cy="824.526899" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+harder-they-fall · Week 1 · 3,467,069 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="1.00000"><text x="200.000000" y="824.526899" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> harder-they-fall</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:3653946 3:3768956 4:3786938" role="group" aria-label="invasion-101" data-series="invasion-101" data-collection-key="invasion-101"> <g id="year-2022-annual-graph-polyline-panel-0-series-76-2299">
+<polyline points="229.231,821.537 258.462,819.697 287.692,819.409 " stroke-linecap="round" style="fill:rgb(0,127,120); fill-opacity:0; stroke:rgb(0,127,120); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="821.536864" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+invasion-101 · Week 2 · 3,653,946 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="819.696709" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+invasion-101 · Week 3 · 3,768,956 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="819.408994" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+invasion-101 · Week 4 · 3,786,938 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="4.00000"><text x="287.692308" y="819.408994" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> invasion-101</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:16447321 2:18904414 3:21138831 4:22993604 5:24559233 6:25954550 7:27179610 8:28238926 9:29260811 10:30274226 11:31245418 12:32125311 13:32959546 14:33737014 15:34492375 16:35170104 17:35838267 18:36488685 19:37138407 20:37737296 21:38328191 22:38913801 23:39450544 24:39978567" role="group" aria-label="matrix-resurrections" data-series="matrix-resurrections" data-collection-key="matrix-resurrections"> <g id="year-2022-annual-graph-polyline-panel-0-series-77-2310">
+<polyline points="200,616.843 229.231,577.529 258.462,541.779 287.692,512.102 316.923,487.052 346.154,464.727 375.385,445.126 404.615,428.177 433.846,411.827 463.077,395.612 492.308,380.073 521.538,365.995 550.769,352.647 580,340.208 609.231,328.122 638.462,317.278 667.692,306.588 696.923,296.181 726.154,285.785 755.385,276.203 784.615,266.749 813.846,257.379 843.077,248.791 872.308,240.343 " stroke-linecap="round" style="fill:rgb(23,91,140); fill-opacity:0; stroke:rgb(23,91,140); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="616.842870" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 1 · 16,447,321 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="577.529377" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 2 · 18,904,414 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="541.778710" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 3 · 21,138,831 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="512.102340" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 4 · 22,993,604 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="487.052276" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 5 · 24,559,233 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="464.727203" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 6 · 25,954,550 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="445.126244" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 7 · 27,179,610 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="428.177189" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 8 · 28,238,926 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="411.827024" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 9 · 29,260,811 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="395.612390" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 10 · 30,274,226 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="380.073316" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 11 · 31,245,418 downloaders
+</title>
+ </circle>
+ <circle cx="521.538462" cy="365.995024" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="12" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 12 · 32,125,311 downloaders
+</title>
+ </circle>
+ <circle cx="550.769231" cy="352.647270" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="13" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 13 · 32,959,546 downloaders
+</title>
+ </circle>
+ <circle cx="580.000000" cy="340.207779" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="14" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 14 · 33,737,014 downloaders
+</title>
+ </circle>
+ <circle cx="609.230769" cy="328.122003" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="15" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 15 · 34,492,375 downloaders
+</title>
+ </circle>
+ <circle cx="638.461538" cy="317.278342" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="16" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 16 · 35,170,104 downloaders
+</title>
+ </circle>
+ <circle cx="667.692308" cy="306.587729" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="17" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 17 · 35,838,267 downloaders
+</title>
+ </circle>
+ <circle cx="696.923077" cy="296.181043" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="18" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 18 · 36,488,685 downloaders
+</title>
+ </circle>
+ <circle cx="726.153846" cy="285.785488" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="19" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 19 · 37,138,407 downloaders
+</title>
+ </circle>
+ <circle cx="755.384615" cy="276.203268" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="20" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 20 · 37,737,296 downloaders
+</title>
+ </circle>
+ <circle cx="784.615385" cy="266.748950" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="21" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 21 · 38,328,191 downloaders
+</title>
+ </circle>
+ <circle cx="813.846154" cy="257.379189" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="22" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 22 · 38,913,801 downloaders
+</title>
+ </circle>
+ <circle cx="843.076923" cy="248.791299" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="23" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 23 · 39,450,544 downloaders
+</title>
+ </circle>
+ <circle cx="872.307692" cy="240.342931" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="24" role="img" tabindex="-1">
+<title>
+matrix-resurrections · Week 24 · 39,978,567 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="24.00000"><text x="872.307692" y="240.342931" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> matrix-resurrections</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:3785089 3:4090564 4:4372943 5:4646495 6:4903379 7:5154264 8:5370222 9:5585475 10:5810715 11:6037144" role="group" aria-label="money-heist-05.2" data-series="money-heist-05.2" data-collection-key="money-heist-05.2"> <g id="year-2022-annual-graph-polyline-panel-0-series-78-2363">
+<polyline points="229.231,819.439 258.462,814.551 287.692,810.033 316.923,805.656 346.154,801.546 375.385,797.532 404.615,794.076 433.846,790.632 463.077,787.029 492.308,783.406 " stroke-dasharray="8 4" stroke-linecap="round" style="fill:rgb(155,67,24); fill-opacity:0; stroke:rgb(155,67,24); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="819.438581" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 2 · 3,785,089 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="814.550979" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 3 · 4,090,564 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="810.032916" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 4 · 4,372,943 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="805.656083" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 5 · 4,646,495 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="801.545938" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 6 · 4,903,379 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="797.531776" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 7 · 5,154,264 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="794.076451" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 8 · 5,370,222 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="790.632401" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 9 · 5,585,475 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="787.028564" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 10 · 5,810,715 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="783.405701" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+money-heist-05.2 · Week 11 · 6,037,144 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="11.00000"><text x="492.307692" y="783.405701" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> money-heist-05.2</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:1408042 3:1664842 4:1885407 5:2077604 6:2233918 7:2376198 8:2509074 9:2509795" role="group" aria-label="mother-android" data-series="mother-android" data-collection-key="mother-android"> <g id="year-2022-annual-graph-polyline-panel-0-series-79-2388">
+<polyline points="229.231,857.471 258.462,853.363 287.692,849.833 316.923,846.758 346.154,844.257 375.385,841.981 404.615,839.855 433.846,839.843 " stroke-dasharray="2 4" stroke-linecap="round" style="fill:rgb(96,106,36); fill-opacity:0; stroke:rgb(96,106,36); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="857.471335" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+mother-android · Week 2 · 1,408,042 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="853.362530" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+mother-android · Week 3 · 1,664,842 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="849.833493" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+mother-android · Week 4 · 1,885,407 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="846.758336" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+mother-android · Week 5 · 2,077,604 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="844.257316" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+mother-android · Week 6 · 2,233,918 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="841.980833" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+mother-android · Week 7 · 2,376,198 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="839.854820" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+mother-android · Week 8 · 2,509,074 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="839.843280" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+mother-android · Week 9 · 2,509,795 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="9.00000"><text x="433.846154" y="839.843280" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> mother-android</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:2065352" role="group" aria-label="narcos-mexico-03" data-series="narcos-mexico-03" data-collection-key="narcos-mexico-03"> <circle cx="229.230769" cy="846.954373" r="4.000000" style="fill:rgb(77,64,93); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+narcos-mexico-03 · Week 2 · 2,065,352 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="2.00000"><text x="229.230769" y="846.954373" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> narcos-mexico-03</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:21412357 2:22471513 3:23393224 4:24253152 5:25046529 6:25789098 7:26474341 8:27075288" role="group" aria-label="no-time-to-die" data-series="no-time-to-die" data-collection-key="no-time-to-die"> <g id="year-2022-annual-graph-polyline-panel-0-series-81-2414">
+<polyline points="200,537.402 229.231,520.456 258.462,505.708 287.692,491.95 316.923,479.256 346.154,467.374 375.385,456.411 404.615,446.795 " stroke-dasharray="9 4" stroke-linecap="round" style="fill:rgb(140,65,109); fill-opacity:0; stroke:rgb(140,65,109); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="537.402291" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 1 · 21,412,357 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="520.455794" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 2 · 22,471,513 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="505.708416" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 3 · 23,393,224 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="491.949568" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 4 · 24,253,152 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="479.255539" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 5 · 25,046,529 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="467.374436" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 6 · 25,789,098 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="456.410544" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 7 · 26,474,341 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="446.795392" r="4.000000" style="fill:rgb(140,65,109); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+no-time-to-die · Week 8 · 27,075,288 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="8.00000"><text x="404.615385" y="446.795392" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> no-time-to-die</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:7676677 2:8189215 3:8715336 4:9227380 5:9694767 6:10206696 7:10659721 8:11089463 9:11533583 10:11725588" role="group" aria-label="one-piece-98x" data-series="one-piece-98x" data-collection-key="one-piece-98x"> <g id="year-2022-annual-graph-polyline-panel-0-series-82-2435">
+<polyline points="200,757.173 229.231,748.973 258.462,740.555 287.692,732.362 316.923,724.884 346.154,716.693 375.385,709.444 404.615,702.569 433.846,695.463 463.077,692.391 " stroke-dasharray="2 3" stroke-linecap="round" style="fill:rgb(82,82,82); fill-opacity:0; stroke:rgb(82,82,82); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="757.173171" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 1 · 7,676,677 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="748.972561" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 2 · 8,189,215 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="740.554630" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 3 · 8,715,336 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="732.361922" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 4 · 9,227,380 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="724.883731" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 5 · 9,694,767 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="716.692866" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 6 · 10,206,696 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="709.444467" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 7 · 10,659,721 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="702.568593" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 8 · 11,089,463 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="695.462674" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 9 · 11,533,583 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="692.390598" r="4.000000" style="fill:rgb(82,82,82); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+one-piece-98x · Week 10 · 11,725,588 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="10.00000"><text x="463.076923" y="692.390598" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> one-piece-98x</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:623674 3:689334 4:754692" role="group" aria-label="princess-switch-3" data-series="princess-switch-3" data-collection-key="princess-switch-3"> <g id="year-2022-annual-graph-polyline-panel-0-series-83-2460">
+<polyline points="229.231,870.021 258.462,868.971 287.692,867.925 " stroke-linecap="round" style="fill:rgb(0,127,120); fill-opacity:0; stroke:rgb(0,127,120); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="870.021218" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+princess-switch-3 · Week 2 · 623,674 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="868.970658" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+princess-switch-3 · Week 3 · 689,334 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="867.924934" r="4.000000" style="fill:rgb(0,127,120); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+princess-switch-3 · Week 4 · 754,692 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="4.00000"><text x="287.692308" y="867.924934" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> princess-switch-3</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:25485879 2:26800641 3:27951153 4:29004226 5:29951343 6:30858398 7:31679280 8:32459200 9:33222384 10:34030054 11:34801206 12:35526467 13:36252586 14:36872153 15:37483841 16:38065761 17:38631943 18:39192448 19:39205604" role="group" aria-label="shang-chi-and-the-legend-of-the-ten-rings" data-series="shang-chi-and-the-legend-of-the-ten-rings" data-collection-key="shang-chi-and-the-legend-of-the-ten-rings"> <g id="year-2022-annual-graph-polyline-panel-0-series-84-2471">
+<polyline points="200,472.226 229.231,451.19 258.462,432.782 287.692,415.932 316.923,400.779 346.154,386.266 375.385,373.132 404.615,360.653 433.846,348.442 463.077,335.519 492.308,323.181 521.538,311.577 550.769,299.959 580,290.046 609.231,280.259 638.462,270.948 667.692,261.889 696.923,252.921 726.154,252.71 " stroke-linecap="round" style="fill:rgb(23,91,140); fill-opacity:0; stroke:rgb(23,91,140); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="472.225937" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 1 · 25,485,879 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="451.189749" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 2 · 26,800,641 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="432.781558" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 3 · 27,951,153 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="415.932388" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 4 · 29,004,226 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="400.778514" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 5 · 29,951,343 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="386.265634" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 6 · 30,858,398 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="373.131522" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 7 · 31,679,280 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="360.652802" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 8 · 32,459,200 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="348.441858" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 9 · 33,222,384 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="335.519138" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 10 · 34,030,054 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="323.180708" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 11 · 34,801,206 downloaders
+</title>
+ </circle>
+ <circle cx="521.538462" cy="311.576528" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="12" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 12 · 35,526,467 downloaders
+</title>
+ </circle>
+ <circle cx="550.769231" cy="299.958626" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="13" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 13 · 36,252,586 downloaders
+</title>
+ </circle>
+ <circle cx="580.000000" cy="290.045552" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="14" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 14 · 36,872,153 downloaders
+</title>
+ </circle>
+ <circle cx="609.230769" cy="280.258550" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="15" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 15 · 37,483,841 downloaders
+</title>
+ </circle>
+ <circle cx="638.461538" cy="270.947827" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="16" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 16 · 38,065,761 downloaders
+</title>
+ </circle>
+ <circle cx="667.692308" cy="261.888915" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="17" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 17 · 38,631,943 downloaders
+</title>
+ </circle>
+ <circle cx="696.923077" cy="252.920837" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="18" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 18 · 39,192,448 downloaders
+</title>
+ </circle>
+ <circle cx="726.153846" cy="252.710336" r="4.000000" style="fill:rgb(23,91,140); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="19" role="img" tabindex="-1">
+<title>
+shang-chi-and-the-legend-of-the-ten-rings · Week 19 · 39,205,604 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="19.00000"><text x="726.153846" y="252.710336" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> shang-chi-and-the-legend-of-the-ten-rings</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="2:30498408 3:30925958 4:31321243 5:31618026" role="group" aria-label="suicide-squad-2021" data-series="suicide-squad-2021" data-collection-key="suicide-squad-2021"> <g id="year-2022-annual-graph-polyline-panel-0-series-85-2514">
+<polyline points="229.231,392.025 258.462,385.185 287.692,378.86 316.923,374.112 " stroke-dasharray="8 4" stroke-linecap="round" style="fill:rgb(155,67,24); fill-opacity:0; stroke:rgb(155,67,24); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="229.230769" cy="392.025472" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+suicide-squad-2021 · Week 2 · 30,498,408 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="385.184672" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+suicide-squad-2021 · Week 3 · 30,925,958 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="378.860114" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+suicide-squad-2021 · Week 4 · 31,321,243 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="374.111586" r="4.000000" style="fill:rgb(155,67,24); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+suicide-squad-2021 · Week 5 · 31,618,026 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="5.00000"><text x="316.923077" y="374.111586" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> suicide-squad-2021</text>
+ </g></g> <g class="izzi-line-series" tabindex="0" data-observations="1:8087669 2:8992829 3:9765911 4:10435995 5:11022516 6:11553251 7:12037171 8:12466156 9:12882303 10:13288560 11:13691376 12:14085801 13:14483427" role="group" aria-label="witcher-02" data-series="witcher-02" data-collection-key="witcher-02"> <g id="year-2022-annual-graph-polyline-panel-0-series-86-2527">
+<polyline points="200,750.597 229.231,736.115 258.462,723.745 287.692,713.024 316.923,703.64 346.154,695.148 375.385,687.405 404.615,680.542 433.846,673.883 463.077,667.383 492.308,660.938 521.538,654.627 550.769,648.265 " stroke-dasharray="2 4" stroke-linecap="round" style="fill:rgb(96,106,36); fill-opacity:0; stroke:rgb(96,106,36); stroke-opacity:1; stroke-width:2.5" />
+ </g>
+ <circle cx="200.000000" cy="750.597299" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="1" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 1 · 8,087,669 downloaders
+</title>
+ </circle>
+ <circle cx="229.230769" cy="736.114740" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="2" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 2 · 8,992,829 downloaders
+</title>
+ </circle>
+ <circle cx="258.461538" cy="723.745425" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="3" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 3 · 9,765,911 downloaders
+</title>
+ </circle>
+ <circle cx="287.692308" cy="713.024082" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="4" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 4 · 10,435,995 downloaders
+</title>
+ </circle>
+ <circle cx="316.923077" cy="703.639749" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="5" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 5 · 11,022,516 downloaders
+</title>
+ </circle>
+ <circle cx="346.153846" cy="695.147984" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="6" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 6 · 11,553,251 downloaders
+</title>
+ </circle>
+ <circle cx="375.384615" cy="687.405266" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="7" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 7 · 12,037,171 downloaders
+</title>
+ </circle>
+ <circle cx="404.615385" cy="680.541509" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="8" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 8 · 12,466,156 downloaders
+</title>
+ </circle>
+ <circle cx="433.846154" cy="673.883153" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="9" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 9 · 12,882,303 downloaders
+</title>
+ </circle>
+ <circle cx="463.076923" cy="667.383040" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="10" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 10 · 13,288,560 downloaders
+</title>
+ </circle>
+ <circle cx="492.307692" cy="660.937986" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="11" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 11 · 13,691,376 downloaders
+</title>
+ </circle>
+ <circle cx="521.538462" cy="654.627185" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="12" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 12 · 14,085,801 downloaders
+</title>
+ </circle>
+ <circle cx="550.769231" cy="648.265173" r="4.000000" style="fill:rgb(96,106,36); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:1" class="weekly-point" data-week="13" role="img" tabindex="-1">
+<title>
+witcher-02 · Week 13 · 14,483,427 downloaders
+</title>
+ </circle>
+ <g class="series-label" paint-order="stroke" data-label-week="13.00000"><text x="550.769231" y="648.265173" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:1; stroke-width:2.5"> witcher-02</text>
+ </g></g><text x="960.000000" y="1052.000000" font-family="Atkinson Hyperlegible" font-size="17.000000pt" text-anchor="middle" text-align="center" font-weight="400" font-style="normal" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> 87 media objects with weekly results</text>
+ </g><desc>Weekly downloader counts for 87 media objects in 2022.</desc></svg>
